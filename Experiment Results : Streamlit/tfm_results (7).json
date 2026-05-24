@@ -1,0 +1,136 @@
+[
+  {
+    "original_text": "日本のガソリン価格については、3月19日から開始した緊急的な激変緩和措置により、全国平均小売価格は170円程度の水準となっています。\n\n例えば、一般的なガソリン価格については、ドイツは、日本円にして、396.7円、フランスは373円、イギリスは338.8円、アメリカは173.9円などです。（※） https://t.co/bMEGx6ExID",
+    "cleaned_text": "日本のガソリン価格については、3月19日から開始した緊急的な激変緩和措置により、全国平均小売価格は170円程度の水準となっています。 例えば、一般的なガソリン価格については、ドイツは、日本円にして、396.7円、フランスは373円、イギリスは338.8円、アメリカは173.9円などです。（※）",
+    "detected_language": "ja",
+    "pivot_text": "As for gasoline prices in Japan, the national average retail price is around 170 yen due to emergency measures to ease drastic changes that began on March 19th. For example, the average price of gasoline in Japan is 396.7 yen in Germany, 373 yen in France, 338.8 yen in the United Kingdom, and 173.9 yen in the United States. (*)",
+    "extracted_claims": [
+      "As for gasoline prices in Japan, the national average retail price is around 170 yen due to emergency measures to ease drastic changes that began on March 19th.",
+      "For example, the average price of gasoline in Japan is 396.7 yen in Germany, 373 yen in France, 338.8 yen in the United Kingdom, and 173.9 yen in the United States."
+    ],
+    "retrieved_evidences": [],
+    "baseline_score": 0.6456563062257954,
+    "context_score": null,
+    "llm_judge_score": null,
+    "llm_judge_status": "llm_judge_skipped_no_evidence",
+    "evidence_judge_verdict": null,
+    "final_score": 0.6457,
+    "primary_verdict": "score_indicates_likely_reliable",
+    "verdict": "score_indicates_likely_reliable",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=None, supervised_score=None, llm_support_score=None. Final score=0.6457. Baseline: Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: no evidence similarity was available.",
+    "limitations": [
+      "Local evidence retrieval disabled.",
+      "LLM-as-judge skipped because no evidence was available."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2049803986572857829",
+      "created_at": "2026-04-30T10:52:08.000Z",
+      "like_count": 35880,
+      "retweet_count": 6105,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "pos",
+      "sentiment_score": 0.6705,
+      "entities": [
+        {
+          "text": "Japan",
+          "label": "GPE"
+        },
+        {
+          "text": "around 170 yen",
+          "label": "MONEY"
+        },
+        {
+          "text": "March 19th",
+          "label": "DATE"
+        },
+        {
+          "text": "Japan",
+          "label": "GPE"
+        },
+        {
+          "text": "396.7 yen",
+          "label": "MONEY"
+        },
+        {
+          "text": "Germany",
+          "label": "GPE"
+        },
+        {
+          "text": "373 yen",
+          "label": "MONEY"
+        },
+        {
+          "text": "France",
+          "label": "GPE"
+        },
+        {
+          "text": "338.8 yen",
+          "label": "MONEY"
+        },
+        {
+          "text": "the United Kingdom",
+          "label": "GPE"
+        },
+        {
+          "text": "173.9 yen",
+          "label": "MONEY"
+        },
+        {
+          "text": "the United States",
+          "label": "GPE"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [],
+    "evidence_source_type": "none",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 0.0
+    },
+    "alignment": [],
+    "alignment_topk": [],
+    "grounded_response": "",
+    "score_verdict": "score_indicates_likely_reliable",
+    "evidence_relevance_label": "not_calculated",
+    "label_bin": null,
+    "context_rationale": "Context not calculated."
+  }
+]

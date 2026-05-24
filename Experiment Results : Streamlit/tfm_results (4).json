@@ -1,0 +1,194 @@
+[
+  {
+    "original_text": "Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals. When I win, the billboards are coming down, and the Migrant Gangs are going home! https://t.co/pW3hwQJJsf",
+    "cleaned_text": "Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals. When I win, the billboards are coming down, and the Migrant Gangs are going home!",
+    "detected_language": "en",
+    "pivot_text": "Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals. When I win, the billboards are coming down, and the Migrant Gangs are going home!",
+    "extracted_claims": [
+      "Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals.",
+      "When I win, the billboards are coming down, and the Migrant Gangs are going home!"
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "77838944",
+        "title": "Springfield pet-eating hoax",
+        "url": "https://en.wikipedia.org/?curid=77838944",
+        "source": "wikipedia",
+        "score": 0.1586,
+        "snippet": "The claims were then amplified by prominent figures in the American right, most notably Republican Ohio senator and vice-presidential nominee JD Vance, followed by his running mate Donald Trump and allies such as Laura Loomer and Elon Musk"
+      },
+      {
+        "doc_id": "65820839",
+        "title": "Donald Trump 2024 presidential campaign",
+        "url": "https://en.wikipedia.org/?curid=65820839",
+        "source": "wikipedia",
+        "score": 0.142,
+        "snippet": "On the campaign trail, Trump faced numerous legal troubles, culminating in four indictments and a felony conviction"
+      }
+    ],
+    "baseline_score": 0.6456563062257954,
+    "context_score": -0.3,
+    "llm_judge_score": 0.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+    "final_score": 0.4278,
+    "primary_verdict": "retrieved_evidence_does_not_support_claim",
+    "verdict": "retrieved_evidence_does_not_support_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.4278. Baseline: Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: weak semantic support (sim≈0.16). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 2 | Evidences: 2 | top_sim=0.159 LLM-as-judge: The evidence provided does not mention Kamala running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals, nor does it provide any information about 'Migrant Gangs'. The text appears to be a false claim with no basis in fact.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "1851328401644405039",
+      "created_at": "2024-10-29T18:21:01.000Z",
+      "like_count": 139831,
+      "retweet_count": 39742,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": false,
+      "translation_mode": "off",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "pos",
+      "sentiment_score": 0.3237,
+      "entities": [
+        {
+          "text": "Kamala",
+          "label": "GPE"
+        },
+        {
+          "text": "Border",
+          "label": "NORP"
+        },
+        {
+          "text": "FREE Legal Services",
+          "label": "ORG"
+        },
+        {
+          "text": "Illegal Alien Criminals",
+          "label": "WORK_OF_ART"
+        },
+        {
+          "text": "the Migrant Gangs",
+          "label": "ORG"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "77838944",
+        "title": "Springfield pet-eating hoax",
+        "url": "https://en.wikipedia.org/?curid=77838944",
+        "source": "wikipedia",
+        "score": 0.1586,
+        "snippet": "Starting in September 2024, false claims spread online saying Haitian immigrants were stealing and eating pets in Springfield, Ohio, United States. The claims began with a local Facebook group post claiming a neighbor's daughter's cat had b..."
+      },
+      {
+        "doc_id": "65820839",
+        "title": "Donald Trump 2024 presidential campaign",
+        "url": "https://en.wikipedia.org/?curid=65820839",
+        "source": "wikipedia",
+        "score": 0.142,
+        "snippet": "Donald Trump, the 45th president of the United States (2017–2021) ran a successful campaign for the 2024 U.S. presidential election. He formally announced his campaign on November 15, 2022, initially battling for the Republican Party's nomi..."
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 0.0
+    },
+    "llm_judge_raw_verdict": "not_supported",
+    "p_llm": 0.0,
+    "llm_rationale": "The evidence provided does not mention Kamala running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals, nor does it provide any information about 'Migrant Gangs'. The text appears to be a false claim with no basis in fact.",
+    "alignment": [
+      {
+        "claim": "Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals.",
+        "evidence_title": "Springfield pet-eating hoax",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=77838944",
+        "score": 0.1237
+      },
+      {
+        "claim": "When I win, the billboards are coming down, and the Migrant Gangs are going home!",
+        "evidence_title": "Springfield pet-eating hoax",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=77838944",
+        "score": 0.1411
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals.",
+        "evidences": [
+          {
+            "title": "Springfield pet-eating hoax",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=77838944",
+            "score": 0.1237
+          },
+          {
+            "title": "Donald Trump 2024 presidential campaign",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=65820839",
+            "score": 0.085
+          }
+        ]
+      },
+      {
+        "claim": "When I win, the billboards are coming down, and the Migrant Gangs are going home!",
+        "evidences": [
+          {
+            "title": "Springfield pet-eating hoax",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=77838944",
+            "score": 0.1411
+          },
+          {
+            "title": "Donald Trump 2024 presidential campaign",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=65820839",
+            "score": 0.1323
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"Kamala is now running billboards near the Border advertising FREE Legal Services for Illegal Alien Criminals.\". Retrieved evidence has low relevance. Sources: wikipedia · Springfield pet-eating hoax; wikipedia · Donald Trump 2024 presidential campaign. Quotes: \"The claims were then amplified by prominent figures in the American right, most notably Republican Ohio senator and vice-presidential nominee JD Vance, followed by his running mate Donald Trump and allies such as Laura Loomer and Elon Musk\" \"On the campaign trail, Trump faced numerous legal troubles, culminating in four indictments and a felony conviction\"",
+    "score_verdict": "score_indicates_likely_unreliable",
+    "evidence_relevance_label": "weak_or_missing_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 2 | Evidences: 2 | top_sim=0.159"
+  }
+]

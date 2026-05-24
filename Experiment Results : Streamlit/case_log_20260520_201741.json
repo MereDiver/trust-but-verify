@@ -1,0 +1,3170 @@
+{
+  "run_timestamp": "20260520_201741",
+  "config": {
+    "dataset": "liar",
+    "split": "valid",
+    "input_file": null,
+    "text": null,
+    "text_file": null,
+    "max_items": 20,
+    "threshold": 0.5,
+    "verdict_low_threshold": 0.45,
+    "verdict_high_threshold": 0.6,
+    "use_local_evidence": true,
+    "use_external": true,
+    "external_top_k": 2,
+    "external_cache": true,
+    "auto_offline": true,
+    "use_wikipedia": true,
+    "use_wikidata": true,
+    "use_newsapi": true,
+    "use_factcheck": true,
+    "use_supervised": false,
+    "use_llm": true,
+    "ollama_model": "llama3.1:8b",
+    "use_linguistic": false,
+    "baseline_weight": 0.5,
+    "context_weight": 0.3,
+    "llm_weight": 0.2,
+    "include_supervised_in_final": false,
+    "include_llm_in_final": true
+  },
+  "metrics": {
+    "labeled_cases": 20,
+    "accuracy": 0.55,
+    "precision": 0.75,
+    "recall": 0.2727272727272727,
+    "f1": 0.4
+  },
+  "cases": [
+    {
+      "original_text": "We have less Americans working now than in the 70s.",
+      "cleaned_text": "We have less Americans working now than in the 70s.",
+      "detected_language": "en",
+      "pivot_text": "We have less Americans working now than in the 70s.",
+      "extracted_claims": [
+        "We have less Americans working now than in the 70s."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "2234641",
+          "title": "Iranian Americans",
+          "url": "https://en.wikipedia.org/?curid=2234641",
+          "source": "wikipedia",
+          "score": 0.3119,
+          "snippet": "However, following the Iranian Revolution in 1979, a much larger wave of Iranians immigrated to the United States, many fleeing repression or pursuing greater economic opportunities"
+        },
+        {
+          "doc_id": "4015968",
+          "title": "Generation Z",
+          "url": "https://en.wikipedia.org/?curid=4015968",
+          "source": "wikipedia",
+          "score": 0.1228,
+          "snippet": "They have fewer teenage pregnancies, consume less alcohol (but not necessarily less of other psychoactive drugs), and are more focused on school and job prospects"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1146,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": 0.1,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.415,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=0.1, supervised_score=None, llm_support_score=0.0. Final score=0.4150. Baseline: Evidence: weak semantic support (sim≈0.31). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 1 | Evidences: 3 | top_sim=0.312 LLM-as-judge: The provided evidence does not mention anything about the number of Americans working in the 70s or currently, making it impossible to determine if there are less Americans working now than in the 70s.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "12134.json",
+        "url": null,
+        "created_at": null,
+        "label": "barely-true",
+        "gold_label": "barely-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.088,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0049,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0205,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "2234641",
+          "title": "Iranian Americans",
+          "url": "https://en.wikipedia.org/?curid=2234641",
+          "source": "wikipedia",
+          "score": 0.3119,
+          "snippet": "Iranian-Americans, also known as Persian Americans, are United States citizens or inhabitants who have Iranian ancestry or citizenship. According to Iran's National Organization for Civil Registration, the United States has the largest Iran..."
+        },
+        {
+          "doc_id": "4015968",
+          "title": "Generation Z",
+          "url": "https://en.wikipedia.org/?curid=4015968",
+          "source": "wikipedia",
+          "score": 0.1228,
+          "snippet": "Generation Z, often shortened to Gen Z and informally known as Zoomers, is the demographic cohort succeeding Millennials and preceding Generation Alpha. Researchers and popular media use the mid-to-late 1990s as starting birth years and the..."
+        },
+        {
+          "doc_id": "https://www.theatlantic.com/ideas/2026/05/climate-change-nature-ecosystems-environmental-movement/687162/",
+          "title": "The Environmental Movement Needs to Touch Grass",
+          "url": "https://www.theatlantic.com/ideas/2026/05/climate-change-nature-ecosystems-environmental-movement/687162/",
+          "source": "newsapi",
+          "score": 0.1075,
+          "snippet": "Yes, literally"
+        },
+        {
+          "doc_id": "https://www.scientificamerican.com/podcast/episode/this-earth-day-three-experts-share-tips-on-how-to-feel-hopeful-about-the-environment/",
+          "title": "This Earth Day, three experts share tips on how to feel hopeful about the environment",
+          "url": "https://www.scientificamerican.com/podcast/episode/this-earth-day-three-experts-share-tips-on-how-to-feel-hopeful-about-the-environment/",
+          "source": "newsapi",
+          "score": 0.0247,
+          "snippet": "This Earth Day three environmental experts share stories about times when environmental action succeeded in saving the planet—and explain why this can be done again"
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided evidence does not mention anything about the number of Americans working in the 70s or currently, making it impossible to determine if there are less Americans working now than in the 70s.",
+      "alignment": [
+        {
+          "claim": "We have less Americans working now than in the 70s.",
+          "evidence_title": "Iranian Americans",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=2234641",
+          "score": 0.2492
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "We have less Americans working now than in the 70s.",
+          "evidences": [
+            {
+              "title": "Iranian Americans",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=2234641",
+              "score": 0.2492
+            },
+            {
+              "title": "Reuters - Fact check example",
+              "source": "Reuters",
+              "url": "https://example.org/reuters-factcheck",
+              "score": 0.1146
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"We have less Americans working now than in the 70s.\". Retrieved evidence has moderate relevance. Sources: wikipedia · Iranian Americans; wikipedia · Generation Z; Reuters · Reuters - Fact check example. Quotes: \"However, following the Iranian Revolution in 1979, a much larger wave of Iranians immigrated to the United States, many fleeing repression or pursuing greater economic opportunities\" \"They have fewer teenage pregnancies, consume less alcohol (but not necessarily less of other psychoactive drugs), and are more focused on school and job prospects\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "moderate_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 1 | Evidences: 3 | top_sim=0.312"
+    },
+    {
+      "original_text": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+      "cleaned_text": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+      "detected_language": "en",
+      "pivot_text": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+      "extracted_claims": [
+        "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs)."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1396,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0582,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0348,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.14). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.140 LLM-as-judge: The provided evidence does not mention Obama's inauguration or the use of the Quran during his swearing-in ceremony.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "238.json",
+        "url": null,
+        "created_at": null,
+        "label": "pants-fire",
+        "gold_label": "pants-fire",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1018,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0506,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0495,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [],
+      "evidence_source_type": "local",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided evidence does not mention Obama's inauguration or the use of the Quran during his swearing-in ceremony.",
+      "alignment": [
+        {
+          "claim": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+          "evidence_title": "Reuters - Fact check example",
+          "evidence_source": "Reuters",
+          "evidence_url": "https://example.org/reuters-factcheck",
+          "score": 0.1396
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+          "evidences": [
+            {
+              "title": "Reuters - Fact check example",
+              "source": "Reuters",
+              "url": "https://example.org/reuters-factcheck",
+              "score": 0.1396
+            },
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.0582
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).\". Retrieved evidence has low relevance. Sources: Reuters · Reuters - Fact check example; WHO · WHO - Vaccines and misinformation; EUvsDisinfo · EU vs Disinfo - Overview. Quotes: \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\" \"Misinformation can reduce uptake and increase preventable disease\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.140"
+    },
+    {
+      "original_text": "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.",
+      "cleaned_text": "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.",
+      "detected_language": "en",
+      "pivot_text": "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.",
+      "extracted_claims": [
+        "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1834,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.1748,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0408,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.18). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.183 LLM-as-judge: The text claims that organizations pretending to be social welfare organizations and engaging in political combat were prohibited by statute a hundred years ago, but none of the provided evidence mentions anything about such a prohibition or organizations' involvement in politics.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "7891.json",
+        "url": null,
+        "created_at": null,
+        "label": "false",
+        "gold_label": "false",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.2022,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1856,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0505,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [],
+      "evidence_source_type": "local",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The text claims that organizations pretending to be social welfare organizations and engaging in political combat were prohibited by statute a hundred years ago, but none of the provided evidence mentions anything about such a prohibition or organizations' involvement in politics.",
+      "alignment": [
+        {
+          "claim": "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.",
+          "evidence_title": "WHO - Vaccines and misinformation",
+          "evidence_source": "WHO",
+          "evidence_url": "https://example.org/who-vaccines",
+          "score": 0.1834
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.",
+          "evidences": [
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.1834
+            },
+            {
+              "title": "EU vs Disinfo - Overview",
+              "source": "EUvsDisinfo",
+              "url": "https://example.org/euvsdisinfo",
+              "score": 0.1748
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.\". Retrieved evidence has low relevance. Sources: WHO · WHO - Vaccines and misinformation; EUvsDisinfo · EU vs Disinfo - Overview; Reuters · Reuters - Fact check example. Quotes: \"Vaccines are rigorously tested for safety and efficacy\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.183"
+    },
+    {
+      "original_text": "Says nearly half of Oregons children are poor.",
+      "cleaned_text": "Says nearly half of Oregons children are poor.",
+      "detected_language": "en",
+      "pivot_text": "Says nearly half of Oregons children are poor.",
+      "extracted_claims": [
+        "Says nearly half of Oregons children are poor."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "2435914",
+          "title": "Child poverty",
+          "url": "https://en.wikipedia.org/?curid=2435914",
+          "source": "wikipedia",
+          "score": 0.5108,
+          "snippet": "It is estimated that 1 billion children (about half of all children worldwide) lack at least one essential necessity such as housing, regular food, or clean water"
+        },
+        {
+          "doc_id": "19283913",
+          "title": "Poverty in the United States",
+          "url": "https://en.wikipedia.org/?curid=19283913",
+          "source": "wikipedia",
+          "score": 0.3318,
+          "snippet": "The majority of adults living in poverty are employed and have at least a high school education"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.146,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.6456563062257954,
+      "context_score": 0.35,
+      "llm_judge_score": 50.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+      "final_score": 0.6253,
+      "primary_verdict": "retrieved_evidence_partially_supports_claim",
+      "verdict": "retrieved_evidence_partially_supports_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=0.35, supervised_score=None, llm_support_score=50.0. Final score=0.6253. Baseline: Evidence: semantic support found (sim≈0.51). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 1 | Evidences: 3 | top_sim=0.511 LLM-as-judge: The text claims that nearly half of Oregon's children are poor, but the provided evidence only mentions global child poverty rates and US poverty rates in general. There is no specific information about Oregon or its children.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "8169.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1248,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0996,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0946,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "2435914",
+          "title": "Child poverty",
+          "url": "https://en.wikipedia.org/?curid=2435914",
+          "source": "wikipedia",
+          "score": 0.5108,
+          "snippet": "Child poverty refers to the state of children living in poverty and applies to children from poor families and orphans being raised with limited or no state resources. UNICEF estimates that 356 million children live in extreme poverty. It i..."
+        },
+        {
+          "doc_id": "19283913",
+          "title": "Poverty in the United States",
+          "url": "https://en.wikipedia.org/?curid=19283913",
+          "source": "wikipedia",
+          "score": 0.3318,
+          "snippet": "In the United States, poverty has both social and political implications. Based on poverty measures used by the Census Bureau (which exclude non-cash factors such as food stamps or medical care or public housing), America had 37 million peo..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 1.0
+      },
+      "llm_judge_raw_verdict": "partially_supported",
+      "p_llm": 0.5,
+      "llm_rationale": "The text claims that nearly half of Oregon's children are poor, but the provided evidence only mentions global child poverty rates and US poverty rates in general. There is no specific information about Oregon or its children.",
+      "alignment": [
+        {
+          "claim": "Says nearly half of Oregons children are poor.",
+          "evidence_title": "Child poverty",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=2435914",
+          "score": 0.5108
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Says nearly half of Oregons children are poor.",
+          "evidences": [
+            {
+              "title": "Child poverty",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=2435914",
+              "score": 0.5108
+            },
+            {
+              "title": "Poverty in the United States",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=19283913",
+              "score": 0.3882
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Says nearly half of Oregons children are poor.\". Retrieved evidence has high relevance. Sources: wikipedia · Child poverty; wikipedia · Poverty in the United States; WHO · WHO - Vaccines and misinformation. Quotes: \"It is estimated that 1 billion children (about half of all children worldwide) lack at least one essential necessity such as housing, regular food, or clean water\" \"The majority of adults living in poverty are employed and have at least a high school education\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_reliable",
+      "evidence_relevance_label": "strong_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 1 | Evidences: 3 | top_sim=0.511"
+    },
+    {
+      "original_text": "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"",
+      "cleaned_text": "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"",
+      "detected_language": "en",
+      "pivot_text": "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"",
+      "extracted_claims": [
+        "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\""
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1428,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1355,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0861,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.14). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.143 LLM-as-judge: The provided evidence does not address the claim about the economic stimulus plan and its programs being stimulative or not.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "929.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1637,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.1604,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1478,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        }
+      ],
+      "external_evidence": [],
+      "evidence_source_type": "local",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided evidence does not address the claim about the economic stimulus plan and its programs being stimulative or not.",
+      "alignment": [
+        {
+          "claim": "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"",
+          "evidence_title": "WHO - Vaccines and misinformation",
+          "evidence_source": "WHO",
+          "evidence_url": "https://example.org/who-vaccines",
+          "score": 0.1428
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"",
+          "evidences": [
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.1428
+            },
+            {
+              "title": "Reuters - Fact check example",
+              "source": "Reuters",
+              "url": "https://example.org/reuters-factcheck",
+              "score": 0.1355
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"\". Retrieved evidence has low relevance. Sources: WHO · WHO - Vaccines and misinformation; Reuters · Reuters - Fact check example; EUvsDisinfo · EU vs Disinfo - Overview. Quotes: \"Misinformation can reduce uptake and increase preventable disease\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.143"
+    },
+    {
+      "original_text": "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.",
+      "cleaned_text": "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.",
+      "detected_language": "en",
+      "pivot_text": "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.",
+      "extracted_claims": [
+        "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "59628",
+          "title": "School shooting",
+          "url": "https://en.wikipedia.org/?curid=59628",
+          "source": "wikipedia",
+          "score": 0.4569,
+          "snippet": "Many school shootings are also categorized as mass shootings due to multiple casualties"
+        },
+        {
+          "doc_id": "12686",
+          "title": "Overview of gun laws by nation",
+          "url": "https://en.wikipedia.org/?curid=12686",
+          "source": "wikipedia",
+          "score": 0.357,
+          "snippet": "Laws of some countries may afford civilians a right to keep and bear arms, and have more liberal gun laws than neighboring jurisdictions"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1773,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.6456563062257954,
+      "context_score": 0.35,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.5253,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=0.35, supervised_score=None, llm_support_score=0.0. Final score=0.5253. Baseline: Evidence: semantic support found (sim≈0.46). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 1 | Evidences: 3 | top_sim=0.457 LLM-as-judge: The provided evidence does not mention anything about armed civilians stopping mass shootings with guns, nor does it provide any statistics on casualties in such situations.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "9416.json",
+        "url": null,
+        "created_at": null,
+        "label": "false",
+        "gold_label": "false",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1924,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0742,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0404,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "12686",
+          "title": "Overview of gun laws by nation",
+          "url": "https://en.wikipedia.org/?curid=12686",
+          "source": "wikipedia",
+          "score": 0.357,
+          "snippet": "Gun laws and policies, collectively referred to as firearms regulation or gun control, regulate the manufacture, sale, transfer, possession, modification, and use of small arms by civilians. Laws of some countries may afford civilians a rig..."
+        },
+        {
+          "doc_id": "59628",
+          "title": "School shooting",
+          "url": "https://en.wikipedia.org/?curid=59628",
+          "source": "wikipedia",
+          "score": 0.4569,
+          "snippet": "A school shooting is an armed attack at an educational institution, involving the use of a firearm. Many school shootings are also categorized as mass shootings due to multiple casualties. The United States has had the highest number of suc..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 1.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided evidence does not mention anything about armed civilians stopping mass shootings with guns, nor does it provide any statistics on casualties in such situations.",
+      "alignment": [
+        {
+          "claim": "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.",
+          "evidence_title": "School shooting",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=59628",
+          "score": 0.5007
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.",
+          "evidences": [
+            {
+              "title": "School shooting",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=59628",
+              "score": 0.5007
+            },
+            {
+              "title": "Overview of gun laws by nation",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=12686",
+              "score": 0.3739
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.\". Retrieved evidence has high relevance. Sources: wikipedia · School shooting; wikipedia · Overview of gun laws by nation; WHO · WHO - Vaccines and misinformation. Quotes: \"Many school shootings are also categorized as mass shootings due to multiple casualties\" \"Laws of some countries may afford civilians a right to keep and bear arms, and have more liberal gun laws than neighboring jurisdictions\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_uncertain",
+      "evidence_relevance_label": "strong_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 1 | Evidences: 3 | top_sim=0.457"
+    },
+    {
+      "original_text": "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.",
+      "cleaned_text": "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.",
+      "detected_language": "en",
+      "pivot_text": "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.",
+      "extracted_claims": [
+        "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "1624",
+          "title": "Andrew Johnson",
+          "url": "https://en.wikipedia.org/?curid=1624",
+          "source": "wikipedia",
+          "score": 0.181,
+          "snippet": "He was the governor of Tennessee for four years, and was elected by the legislature to the U"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.1525,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1363,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.18). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.181 LLM-as-judge: The provided evidence does not mention Tennessee providing millions of dollars to a virtual school company, nor does it discuss results at the bottom of the bottom.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "6861.json",
+        "url": null,
+        "created_at": null,
+        "label": "true",
+        "gold_label": "true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.1861,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1212,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1087,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "1624",
+          "title": "Andrew Johnson",
+          "url": "https://en.wikipedia.org/?curid=1624",
+          "source": "wikipedia",
+          "score": 0.181,
+          "snippet": "Andrew Johnson (December 29, 1808 – July 31, 1875) was the 17th president of the United States, serving from 1865 to 1869. The 16th vice president, he assumed the presidency following the assassination of Abraham Lincoln. Johnson was a War ..."
+        },
+        {
+          "doc_id": "33589",
+          "title": "Walmart",
+          "url": "https://en.wikipedia.org/?curid=33589",
+          "source": "wikipedia",
+          "score": 0.0635,
+          "snippet": "Walmart Inc. is an American multinational retail corporation that operates a chain of hypermarkets (also called supercenters), discount department stores, and grocery stores in the United States and 19 other countries. It is headquartered i..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided evidence does not mention Tennessee providing millions of dollars to a virtual school company, nor does it discuss results at the bottom of the bottom.",
+      "alignment": [
+        {
+          "claim": "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.",
+          "evidence_title": "EU vs Disinfo - Overview",
+          "evidence_source": "EUvsDisinfo",
+          "evidence_url": "https://example.org/euvsdisinfo",
+          "score": 0.1525
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.",
+          "evidences": [
+            {
+              "title": "EU vs Disinfo - Overview",
+              "source": "EUvsDisinfo",
+              "url": "https://example.org/euvsdisinfo",
+              "score": 0.1525
+            },
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.1363
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.\". Retrieved evidence has low relevance. Sources: wikipedia · Andrew Johnson; EUvsDisinfo · EU vs Disinfo - Overview; WHO · WHO - Vaccines and misinformation. Quotes: \"He was the governor of Tennessee for four years, and was elected by the legislature to the U\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.181"
+    },
+    {
+      "original_text": "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.",
+      "cleaned_text": "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.",
+      "detected_language": "en",
+      "pivot_text": "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.",
+      "extracted_claims": [
+        "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0872,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        },
+        {
+          "doc_id": "5339004",
+          "title": "Slavery in ancient Rome",
+          "url": "https://en.wikipedia.org/?curid=5339004",
+          "source": "wikipedia",
+          "score": 0.0695,
+          "snippet": "Although a law was passed to ban debt slavery quite early in Rome's history, some people sold themselves into contractual slavery to escape poverty"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0256,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.09). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.087 LLM-as-judge: None of the provided evidence mentions anything about health care reform plans, socialized systems in Britain, or treatment costs.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "1122.json",
+        "url": null,
+        "created_at": null,
+        "label": "false",
+        "gold_label": "false",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0969,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": -0.0216,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0257,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "5339004",
+          "title": "Slavery in ancient Rome",
+          "url": "https://en.wikipedia.org/?curid=5339004",
+          "source": "wikipedia",
+          "score": 0.0695,
+          "snippet": "Slavery played an important role in the society and economy of ancient Rome. Unskilled or low-skill slaves labored in the fields, mines, and mills with few opportunities for advancement and little chance of freedom. Skilled and educated sla..."
+        },
+        {
+          "doc_id": "23486968",
+          "title": "Juan Perón",
+          "url": "https://en.wikipedia.org/?curid=23486968",
+          "source": "wikipedia",
+          "score": -0.0093,
+          "snippet": "Juan Domingo Perón (UK: , US:  , Spanish: [ˈxwan doˈmiŋɡo peˈɾon] ; 8 October 1895 – 1 July 1974) was an Argentine military officer and politician who was the 29th and 40th president of Argentina, serving from 1946 to his overthrow in 1955,..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided evidence mentions anything about health care reform plans, socialized systems in Britain, or treatment costs.",
+      "alignment": [
+        {
+          "claim": "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.",
+          "evidence_title": "WHO - Vaccines and misinformation",
+          "evidence_source": "WHO",
+          "evidence_url": "https://example.org/who-vaccines",
+          "score": 0.0872
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.",
+          "evidences": [
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.0872
+            },
+            {
+              "title": "Slavery in ancient Rome",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=5339004",
+              "score": 0.03
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.\". Retrieved evidence has low relevance. Sources: WHO · WHO - Vaccines and misinformation; wikipedia · Slavery in ancient Rome; EUvsDisinfo · EU vs Disinfo - Overview. Quotes: \"Misinformation can reduce uptake and increase preventable disease\" \"Although a law was passed to ban debt slavery quite early in Rome's history, some people sold themselves into contractual slavery to escape poverty\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.087"
+    },
+    {
+      "original_text": "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.",
+      "cleaned_text": "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.",
+      "detected_language": "en",
+      "pivot_text": "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.",
+      "extracted_claims": [
+        "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "https://www.politifact.com/factchecks/2016/sep/27/hillary-clinton/true-hillary-clinton-says-federal-government-sued-/",
+          "title": "True: Hillary Clinton says federal government sued Donald Trump ...",
+          "url": "https://www.politifact.com/factchecks/2016/sep/27/hillary-clinton/true-hillary-clinton-says-federal-government-sued-/",
+          "source": "factcheck:PolitiFact",
+          "score": 0.8105,
+          "snippet": "Says Donald Trump \"started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans"
+        },
+        {
+          "doc_id": "50803613",
+          "title": "Racial views of Donald Trump",
+          "url": "https://en.wikipedia.org/?curid=50803613",
+          "source": "wikipedia",
+          "score": 0.6149,
+          "snippet": "In 1973, Trump and his company Trump Management were sued by the Department of Justice for housing discrimination against African-American renters; he settled the suit, entering into a consent decree to end the practices without admitting w..."
+        },
+        {
+          "doc_id": "2162835",
+          "title": "Racism in the United States",
+          "url": "https://en.wikipedia.org/?curid=2162835",
+          "source": "wikipedia",
+          "score": 0.3257,
+          "snippet": "Racism has been reflected in discriminatory laws, practices, and actions (including violence) against racial or ethnic groups throughout the history of the United States"
+        }
+      ],
+      "baseline_score": 0.6456563062257954,
+      "context_score": 0.35,
+      "llm_judge_score": 80.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_supports_claim",
+      "final_score": 0.6853,
+      "primary_verdict": "retrieved_evidence_supports_claim",
+      "verdict": "retrieved_evidence_supports_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=0.35, supervised_score=None, llm_support_score=80.0. Final score=0.6853. Baseline: Evidence: semantic support found (sim≈0.81). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 1 | Evidences: 3 | top_sim=0.810 LLM-as-judge: The text is supported by two out of three sources, with both Wikipedia snippets confirming that Donald Trump was sued by the Justice Department for racial discrimination in 1973. The PolitiFact snippet also supports this claim.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "13138.json",
+        "url": null,
+        "created_at": null,
+        "label": "true",
+        "gold_label": "true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0954,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.083,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.08,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "50803613",
+          "title": "Racial views of Donald Trump",
+          "url": "https://en.wikipedia.org/?curid=50803613",
+          "source": "wikipedia",
+          "score": 0.6149,
+          "snippet": "Donald Trump, the 45th and 47th president of the United States, has a history of speech and actions that have been viewed by scholars and the public as racist or sympathetic to white supremacy. Journalists, friends, family, and former emplo..."
+        },
+        {
+          "doc_id": "2162835",
+          "title": "Racism in the United States",
+          "url": "https://en.wikipedia.org/?curid=2162835",
+          "source": "wikipedia",
+          "score": 0.3257,
+          "snippet": "Racism has been reflected in discriminatory laws, practices, and actions (including violence) against racial or ethnic groups throughout the history of the United States. Since the early colonial era, White Americans have generally enjoyed ..."
+        },
+        {
+          "doc_id": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+          "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "source": "newsapi",
+          "score": 0.1168,
+          "snippet": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUBdokumen.pub"
+        },
+        {
+          "doc_id": "https://www.politifact.com/factchecks/2016/sep/27/hillary-clinton/true-hillary-clinton-says-federal-government-sued-/",
+          "title": "True: Hillary Clinton says federal government sued Donald Trump ...",
+          "url": "https://www.politifact.com/factchecks/2016/sep/27/hillary-clinton/true-hillary-clinton-says-federal-government-sued-/",
+          "source": "factcheck:PolitiFact",
+          "score": 0.8105,
+          "snippet": "Says Donald Trump \"started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.\""
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 1.0
+      },
+      "llm_judge_raw_verdict": "supported",
+      "p_llm": 0.8,
+      "llm_rationale": "The text is supported by two out of three sources, with both Wikipedia snippets confirming that Donald Trump was sued by the Justice Department for racial discrimination in 1973. The PolitiFact snippet also supports this claim.",
+      "alignment": [
+        {
+          "claim": "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.",
+          "evidence_title": "True: Hillary Clinton says federal government sued Donald Trump ...",
+          "evidence_source": "factcheck:PolitiFact",
+          "evidence_url": "https://www.politifact.com/factchecks/2016/sep/27/hillary-clinton/true-hillary-clinton-says-federal-government-sued-/",
+          "score": 0.8105
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.",
+          "evidences": [
+            {
+              "title": "True: Hillary Clinton says federal government sued Donald Trump ...",
+              "source": "factcheck:PolitiFact",
+              "url": "https://www.politifact.com/factchecks/2016/sep/27/hillary-clinton/true-hillary-clinton-says-federal-government-sued-/",
+              "score": 0.8105
+            },
+            {
+              "title": "Racial views of Donald Trump",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=50803613",
+              "score": 0.7322
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.\". Retrieved evidence has high relevance. Sources: factcheck:PolitiFact · True: Hillary Clinton says federal government sued Donald Trump ...; wikipedia · Racial views of Donald Trump; wikipedia · Racism in the United States. Quotes: \"Says Donald Trump \"started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans\" \"In 1973, Trump and his company Trump Management were sued by the Department of Justice for housing discrimination against African-American renters; he settled the suit, entering into a consent decree to end the practices without admitting w...\" \"Racism has been reflected in discriminatory laws, practices, and actions (including violence) against racial or ethnic groups throughout the history of the United States\"",
+      "score_verdict": "score_indicates_likely_reliable",
+      "evidence_relevance_label": "strong_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 1 | Evidences: 3 | top_sim=0.810"
+    },
+    {
+      "original_text": "Bill White has a long history of trying to limit or even disenfranchise military voters.",
+      "cleaned_text": "Bill White has a long history of trying to limit or even disenfranchise military voters.",
+      "detected_language": "en",
+      "pivot_text": "Bill White has a long history of trying to limit or even disenfranchise military voters.",
+      "extracted_claims": [
+        "Bill White has a long history of trying to limit or even disenfranchise military voters."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "102446",
+          "title": "Huey Long",
+          "url": "https://en.wikipedia.org/?curid=102446",
+          "source": "wikipedia",
+          "score": 0.3031,
+          "snippet": "His opponents argued his policies and methods were unconstitutional and authoritarian"
+        },
+        {
+          "doc_id": "37179209",
+          "title": "Voter identification laws in the United States",
+          "url": "https://en.wikipedia.org/?curid=37179209",
+          "source": "wikipedia",
+          "score": 0.2616,
+          "snippet": "Research has also shown that Republican legislators in swing states, states with rapidly diversifying populations, and districts with sizable black, Latino, or immigrant populations have pushed the hardest for voter ID laws"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1983,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": 0.1,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.415,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=0.1, supervised_score=None, llm_support_score=0.0. Final score=0.4150. Baseline: Evidence: weak semantic support (sim≈0.30). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 1 | Evidences: 3 | top_sim=0.303 LLM-as-judge: The provided evidence does not mention Bill White, and therefore does not support or contradict the claim about his actions regarding military voters.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "1880.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.1838,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.1724,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.098,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "102446",
+          "title": "Huey Long",
+          "url": "https://en.wikipedia.org/?curid=102446",
+          "source": "wikipedia",
+          "score": 0.3031,
+          "snippet": "Huey Pierce Long Jr. (August 30, 1893 – September 10, 1935), nicknamed \"The Kingfish\", was an American politician who served as the 40th governor of Louisiana from 1928 to 1932 and as a United States senator from 1932 until his assassinatio..."
+        },
+        {
+          "doc_id": "37179209",
+          "title": "Voter identification laws in the United States",
+          "url": "https://en.wikipedia.org/?curid=37179209",
+          "source": "wikipedia",
+          "score": 0.2616,
+          "snippet": "Voter ID laws in the United States are laws that require a person to provide some form of official identification before they are permitted to register to vote, receive a ballot for an election, or to actually vote in elections in the Unite..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided evidence does not mention Bill White, and therefore does not support or contradict the claim about his actions regarding military voters.",
+      "alignment": [
+        {
+          "claim": "Bill White has a long history of trying to limit or even disenfranchise military voters.",
+          "evidence_title": "Huey Long",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=102446",
+          "score": 0.2605
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Bill White has a long history of trying to limit or even disenfranchise military voters.",
+          "evidences": [
+            {
+              "title": "Huey Long",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=102446",
+              "score": 0.2605
+            },
+            {
+              "title": "Voter identification laws in the United States",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=37179209",
+              "score": 0.2309
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Bill White has a long history of trying to limit or even disenfranchise military voters.\". Retrieved evidence has moderate relevance. Sources: wikipedia · Huey Long; wikipedia · Voter identification laws in the United States; WHO · WHO - Vaccines and misinformation. Quotes: \"His opponents argued his policies and methods were unconstitutional and authoritarian\" \"Research has also shown that Republican legislators in swing states, states with rapidly diversifying populations, and districts with sizable black, Latino, or immigrant populations have pushed the hardest for voter ID laws\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "moderate_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 1 | Evidences: 3 | top_sim=0.303"
+    },
+    {
+      "original_text": "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.",
+      "cleaned_text": "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.",
+      "detected_language": "en",
+      "pivot_text": "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.",
+      "extracted_claims": [
+        "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "46979246",
+          "title": "Donald Trump 2016 presidential campaign",
+          "url": "https://en.wikipedia.org/?curid=46979246",
+          "source": "wikipedia",
+          "score": 0.2773,
+          "snippet": "As president, Trump repeatedly rejected the conclusions of the U"
+        },
+        {
+          "doc_id": "5043544",
+          "title": "Democratic Party (United States)",
+          "url": "https://en.wikipedia.org/?curid=5043544",
+          "source": "wikipedia",
+          "score": 0.1806,
+          "snippet": "The party's labor union element has weakened since the 1970s amid deindustrialization, and during the 1980s it lost many white working-class voters to the Republicans under Ronald Reagan"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.079,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": 0.1,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.415,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=0.1, supervised_score=None, llm_support_score=0.0. Final score=0.4150. Baseline: Evidence: weak semantic support (sim≈0.28). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 1 | Evidences: 3 | top_sim=0.277 LLM-as-judge: None of the provided evidence mentions John McCain's chief economic adviser estimating that Trump's promises would cause America to lose 3.5 million jobs.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "12803.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.1147,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0789,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.002,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "5043544",
+          "title": "Democratic Party (United States)",
+          "url": "https://en.wikipedia.org/?curid=5043544",
+          "source": "wikipedia",
+          "score": 0.1806,
+          "snippet": "The Democratic Party is a liberal political party in the United States, sitting on the center to center-left of the political spectrum. Founded in 1828, it is the world's oldest active political party. Its main rival is the Republican Party..."
+        },
+        {
+          "doc_id": "46979246",
+          "title": "Donald Trump 2016 presidential campaign",
+          "url": "https://en.wikipedia.org/?curid=46979246",
+          "source": "wikipedia",
+          "score": 0.2773,
+          "snippet": "Donald Trump ran a successful campaign for the 2016 U.S. presidential election. He formally announced his campaign on June 16, 2015, at Trump Tower in New York City, initially battling for the Republican Party's nomination. On May 26, 2016,..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided evidence mentions John McCain's chief economic adviser estimating that Trump's promises would cause America to lose 3.5 million jobs.",
+      "alignment": [
+        {
+          "claim": "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.",
+          "evidence_title": "Democratic Party (United States)",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=5043544",
+          "score": 0.1976
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.",
+          "evidences": [
+            {
+              "title": "Democratic Party (United States)",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=5043544",
+              "score": 0.1976
+            },
+            {
+              "title": "Donald Trump 2016 presidential campaign",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=46979246",
+              "score": 0.1974
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.\". Retrieved evidence has moderate relevance. Sources: wikipedia · Donald Trump 2016 presidential campaign; wikipedia · Democratic Party (United States); WHO · WHO - Vaccines and misinformation. Quotes: \"As president, Trump repeatedly rejected the conclusions of the U\" \"The party's labor union element has weakened since the 1970s amid deindustrialization, and during the 1980s it lost many white working-class voters to the Republicans under Ronald Reagan\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "moderate_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 1 | Evidences: 3 | top_sim=0.277"
+    },
+    {
+      "original_text": "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.",
+      "cleaned_text": "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.",
+      "detected_language": "en",
+      "pivot_text": "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.",
+      "extracted_claims": [
+        "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0821,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.068,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        },
+        {
+          "doc_id": "43232150",
+          "title": "List of events at Soldier Field",
+          "url": "https://en.wikipedia.org/?curid=43232150",
+          "source": "wikipedia",
+          "score": 0.0532,
+          "snippet": "It has primarily served as the home field of the Chicago Bears professional football club for over four decades, but it also hosted numerous other events in its more than 100 years of existence"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 50.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+      "final_score": 0.455,
+      "primary_verdict": "retrieved_evidence_partially_supports_claim",
+      "verdict": "retrieved_evidence_partially_supports_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=50.0. Final score=0.4550. Baseline: Evidence: weak semantic support (sim≈0.08). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.082 LLM-as-judge: The text claims that 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states. However, the provided evidence does not mention job statistics or employment data for Wisconsin in 2011.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "5409.json",
+        "url": null,
+        "created_at": null,
+        "label": "false",
+        "gold_label": "false",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1195,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.044,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0439,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "28303979",
+          "title": "List of Pawn Stars episodes",
+          "url": "https://en.wikipedia.org/?curid=28303979",
+          "source": "wikipedia",
+          "score": 0.0183,
+          "snippet": "Pawn Stars is an American reality television series that premiered on History on July 19, 2009. The series is filmed in Las Vegas, Nevada, where it chronicles the activities at the World Famous Gold & Silver Pawn Shop, a 24-hour family busi..."
+        },
+        {
+          "doc_id": "43232150",
+          "title": "List of events at Soldier Field",
+          "url": "https://en.wikipedia.org/?curid=43232150",
+          "source": "wikipedia",
+          "score": 0.0532,
+          "snippet": "Soldier Field is a stadium that opened in 1924. It has primarily served as the home field of the Chicago Bears professional football club for over four decades, but it also hosted numerous other events in its more than 100 years of existenc..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "partially_supported",
+      "p_llm": 0.5,
+      "llm_rationale": "The text claims that 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states. However, the provided evidence does not mention job statistics or employment data for Wisconsin in 2011.",
+      "alignment": [
+        {
+          "claim": "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.",
+          "evidence_title": "Reuters - Fact check example",
+          "evidence_source": "Reuters",
+          "evidence_url": "https://example.org/reuters-factcheck",
+          "score": 0.0821
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.",
+          "evidences": [
+            {
+              "title": "Reuters - Fact check example",
+              "source": "Reuters",
+              "url": "https://example.org/reuters-factcheck",
+              "score": 0.0821
+            },
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.068
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.\". Retrieved evidence has low relevance. Sources: Reuters · Reuters - Fact check example; WHO · WHO - Vaccines and misinformation; wikipedia · List of events at Soldier Field. Quotes: \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\" \"Misinformation can reduce uptake and increase preventable disease\" \"It has primarily served as the home field of the Chicago Bears professional football club for over four decades, but it also hosted numerous other events in its more than 100 years of existence\"",
+      "score_verdict": "score_indicates_uncertain",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.082"
+    },
+    {
+      "original_text": "State revenue projections have missed the mark month after month.",
+      "cleaned_text": "State revenue projections have missed the mark month after month.",
+      "detected_language": "en",
+      "pivot_text": "State revenue projections have missed the mark month after month.",
+      "extracted_claims": [
+        "State revenue projections have missed the mark month after month."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "44247642",
+          "title": "Kansas experiment",
+          "url": "https://en.wikipedia.org/?curid=44247642",
+          "source": "wikipedia",
+          "score": 0.2221,
+          "snippet": "However, economic growth was consistently below average during the experiment, and by 2017, state revenues had fallen by hundreds of millions of dollars, causing spending on roads, bridges, and education to be slashed"
+        },
+        {
+          "doc_id": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-28th-april-2026/article70912004.ece",
+          "title": "Sensex today | Stock Market Highlights: Sensex settled 416.72 pts, or 0.54%, lower at 76,886.91; Nifty 50 falls 97 pts, or 0.4%, to 23,995.70",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-28th-april-2026/article70912004.ece",
+          "source": "newsapi",
+          "score": 0.143,
+          "snippet": "Sensex, Nifty highlights on Apr 28:Stock market benchmark indices Sensex and Nifty buckled under selling pressure on Tuesday as a sharp rally in oil prices and foreign fund outflows dented investors’ sentiment"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.1179,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.22). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.222 LLM-as-judge: None of the provided evidence mentions state revenue projections missing the mark month after month.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "7313.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0845,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0718,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0057,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "3757812",
+          "title": "Victory Tour (The Jacksons)",
+          "url": "https://en.wikipedia.org/?curid=3757812",
+          "source": "wikipedia",
+          "score": 0.1156,
+          "snippet": "The Victory Tour was a concert tour by the Jacksons, from July to December 1984. It was the only tour with all six Jackson brothers, although Jackie was injured for some of it. The group performed 55 concerts to an audience of approximately..."
+        },
+        {
+          "doc_id": "44247642",
+          "title": "Kansas experiment",
+          "url": "https://en.wikipedia.org/?curid=44247642",
+          "source": "wikipedia",
+          "score": 0.2221,
+          "snippet": "The Kansas experiment was a name given to a controversial and widely noted tax-cutting policy/agenda of Kansas Governor Sam Brownback that began with Brownback signing a bill cutting state taxes (Kansas Senate Bill Substitute HB 2117), in M..."
+        },
+        {
+          "doc_id": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-28th-april-2026/article70912004.ece",
+          "title": "Sensex today | Stock Market Highlights: Sensex settled 416.72 pts, or 0.54%, lower at 76,886.91; Nifty 50 falls 97 pts, or 0.4%, to 23,995.70",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-28th-april-2026/article70912004.ece",
+          "source": "newsapi",
+          "score": 0.143,
+          "snippet": "Sensex, Nifty highlights on Apr 28:Stock market benchmark indices Sensex and Nifty buckled under selling pressure on Tuesday as a sharp rally in oil prices and foreign fund outflows dented investors’ sentiment."
+        },
+        {
+          "doc_id": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+          "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "source": "newsapi",
+          "score": 0.0395,
+          "snippet": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUBdokumen.pub"
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided evidence mentions state revenue projections missing the mark month after month.",
+      "alignment": [
+        {
+          "claim": "State revenue projections have missed the mark month after month.",
+          "evidence_title": "Kansas experiment",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=44247642",
+          "score": 0.211
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "State revenue projections have missed the mark month after month.",
+          "evidences": [
+            {
+              "title": "Kansas experiment",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=44247642",
+              "score": 0.211
+            },
+            {
+              "title": "Sensex today | Stock Market Highlights: Sensex settled 416.72 pts, or 0.54%, lower at 76,886.91; Nifty 50 falls 97 pts, or 0.4%, to 23,995.70",
+              "source": "newsapi",
+              "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-28th-april-2026/article70912004.ece",
+              "score": 0.143
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"State revenue projections have missed the mark month after month.\". Retrieved evidence has low relevance. Sources: wikipedia · Kansas experiment; newsapi · Sensex today | Stock Market Highlights: Sensex settled 416.72 pts, or 0.54%, lower at 76,886.91; Nifty 50 falls 97 pts, or 0.4%, to 23,995.70; Reuters · Reuters - Fact check example. Quotes: \"However, economic growth was consistently below average during the experiment, and by 2017, state revenues had fallen by hundreds of millions of dollars, causing spending on roads, bridges, and education to be slashed\" \"Sensex, Nifty highlights on Apr 28:Stock market benchmark indices Sensex and Nifty buckled under selling pressure on Tuesday as a sharp rally in oil prices and foreign fund outflows dented investors’ sentiment\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.222"
+    },
+    {
+      "original_text": "The median income of a middle class family went down $2,100 from 2001 to 2007.",
+      "cleaned_text": "The median income of a middle class family went down $2,100 from 2001 to 2007.",
+      "detected_language": "en",
+      "pivot_text": "The median income of a middle class family went down $2,100 from 2001 to 2007.",
+      "extracted_claims": [
+        "The median income of a middle class family went down $2,100 from 2001 to 2007."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "112359",
+          "title": "Seymour, Indiana",
+          "url": "https://en.wikipedia.org/?curid=112359",
+          "source": "wikipedia",
+          "score": 0.0299,
+          "snippet": "Its population was 21,569 at the 2020 census"
+        },
+        {
+          "doc_id": "22489",
+          "title": "Oklahoma",
+          "url": "https://en.wikipedia.org/?curid=22489",
+          "source": "wikipedia",
+          "score": 0.0216,
+          "snippet": "Partially in the western extreme of the Upland South, it is the 20th-most extensive and the 28th-most populous of the 50 United States"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0034,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.03). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.030 LLM-as-judge: None of the provided evidence mentions median income or any economic data, making it impossible to support or contradict the claim.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "4809.json",
+        "url": null,
+        "created_at": null,
+        "label": "true",
+        "gold_label": "true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0145,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0115,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0122,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "22489",
+          "title": "Oklahoma",
+          "url": "https://en.wikipedia.org/?curid=22489",
+          "source": "wikipedia",
+          "score": 0.0216,
+          "snippet": "Oklahoma (  OH-klə-HOH-mə; Choctaw: Oklahumma, pronounced [oklahómma]) is a landlocked state in the South Central and Southwestern regions of the United States. It borders Texas to the southwest, Kansas to the north, Missouri to the northea..."
+        },
+        {
+          "doc_id": "112359",
+          "title": "Seymour, Indiana",
+          "url": "https://en.wikipedia.org/?curid=112359",
+          "source": "wikipedia",
+          "score": 0.0299,
+          "snippet": "Seymour is a city in Jackson and Redding Townships, Jackson County, Indiana, United States. It is situated about 62 miles (100 km) south of Indianapolis and 55 miles (89 km) north of Louisville, Kentucky. Its population was 21,569 at the 20..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided evidence mentions median income or any economic data, making it impossible to support or contradict the claim.",
+      "alignment": [
+        {
+          "claim": "The median income of a middle class family went down $2,100 from 2001 to 2007.",
+          "evidence_title": "Seymour, Indiana",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=112359",
+          "score": 0.0781
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "The median income of a middle class family went down $2,100 from 2001 to 2007.",
+          "evidences": [
+            {
+              "title": "Seymour, Indiana",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=112359",
+              "score": 0.0781
+            },
+            {
+              "title": "Oklahoma",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=22489",
+              "score": 0.0091
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"The median income of a middle class family went down $2,100 from 2001 to 2007.\". Retrieved evidence has low relevance. Sources: wikipedia · Seymour, Indiana; wikipedia · Oklahoma; WHO · WHO - Vaccines and misinformation. Quotes: \"Its population was 21,569 at the 2020 census\" \"Partially in the western extreme of the Upland South, it is the 20th-most extensive and the 28th-most populous of the 50 United States\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.030"
+    },
+    {
+      "original_text": "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.",
+      "cleaned_text": "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.",
+      "detected_language": "en",
+      "pivot_text": "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.",
+      "extracted_claims": [
+        "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.2685,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0656,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0612,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.3318122278318339,
+      "context_score": 0.1,
+      "llm_judge_score": 50.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+      "final_score": 0.4309,
+      "primary_verdict": "retrieved_evidence_partially_supports_claim",
+      "verdict": "retrieved_evidence_partially_supports_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.3318, context_score=0.1, supervised_score=None, llm_support_score=50.0. Final score=0.4309. Baseline: Penalty: absolutist language detected (baseline). Evidence: weak semantic support (sim≈0.27). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 1 | Evidences: 3 | top_sim=0.269 LLM-as-judge: The text claims that no one should have the right to use government funds or institutions to portray acts morally reprehensible to the vast majority of Americans, but the evidence does not directly support this claim. The EUvsDisinfo snippet mentions disinformation campaigns using emotional language and selective framing, which could be related to the issue, but it's a stretch. The Reuters snippet is about fact-checking, which is unrelated. The WHO snippet talks about vaccines and misinformation, also unrelated.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "1671.json",
+        "url": null,
+        "created_at": null,
+        "label": "barely-true",
+        "gold_label": "barely-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.3158,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0613,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0221,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [],
+      "evidence_source_type": "local",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 1.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "partially_supported",
+      "p_llm": 0.5,
+      "llm_rationale": "The text claims that no one should have the right to use government funds or institutions to portray acts morally reprehensible to the vast majority of Americans, but the evidence does not directly support this claim. The EUvsDisinfo snippet mentions disinformation campaigns using emotional language and selective framing, which could be related to the issue, but it's a stretch. The Reuters snippet is about fact-checking, which is unrelated. The WHO snippet talks about vaccines and misinformation, also unrelated.",
+      "alignment": [
+        {
+          "claim": "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.",
+          "evidence_title": "EU vs Disinfo - Overview",
+          "evidence_source": "EUvsDisinfo",
+          "evidence_url": "https://example.org/euvsdisinfo",
+          "score": 0.2685
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.",
+          "evidences": [
+            {
+              "title": "EU vs Disinfo - Overview",
+              "source": "EUvsDisinfo",
+              "url": "https://example.org/euvsdisinfo",
+              "score": 0.2685
+            },
+            {
+              "title": "Reuters - Fact check example",
+              "source": "Reuters",
+              "url": "https://example.org/reuters-factcheck",
+              "score": 0.0656
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.\". Retrieved evidence has moderate relevance. Sources: EUvsDisinfo · EU vs Disinfo - Overview; Reuters · Reuters - Fact check example; WHO · WHO - Vaccines and misinformation. Quotes: \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "moderate_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 1 | Evidences: 3 | top_sim=0.269"
+    },
+    {
+      "original_text": "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.",
+      "cleaned_text": "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.",
+      "detected_language": "en",
+      "pivot_text": "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.",
+      "extracted_claims": [
+        "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0212,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0134,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": -0.0598,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.02). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.021 LLM-as-judge: None of the provided sources provide any information about Rick Perry's views on Social Security, Medicaid, or federal income tax.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "4348.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.055,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0036,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": -0.0057,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [],
+      "evidence_source_type": "local",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided sources provide any information about Rick Perry's views on Social Security, Medicaid, or federal income tax.",
+      "alignment": [
+        {
+          "claim": "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.",
+          "evidence_title": "EU vs Disinfo - Overview",
+          "evidence_source": "EUvsDisinfo",
+          "evidence_url": "https://example.org/euvsdisinfo",
+          "score": 0.0212
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.",
+          "evidences": [
+            {
+              "title": "EU vs Disinfo - Overview",
+              "source": "EUvsDisinfo",
+              "url": "https://example.org/euvsdisinfo",
+              "score": 0.0212
+            },
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.0134
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.\". Retrieved evidence has low relevance. Sources: EUvsDisinfo · EU vs Disinfo - Overview; WHO · WHO - Vaccines and misinformation; Reuters · Reuters - Fact check example. Quotes: \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\" \"Misinformation can reduce uptake and increase preventable disease\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.021"
+    },
+    {
+      "original_text": "Two thirds to three quarters of people without [health] insurance in Rhode Island work.",
+      "cleaned_text": "Two thirds to three quarters of people without [health] insurance in Rhode Island work.",
+      "detected_language": "en",
+      "pivot_text": "Two thirds to three quarters of people without [health] insurance in Rhode Island work.",
+      "extracted_claims": [
+        "Two thirds to three quarters of people without [health] insurance in Rhode Island work."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "17565113",
+          "title": "Health insurance coverage in the United States",
+          "url": "https://en.wikipedia.org/?curid=17565113",
+          "source": "wikipedia",
+          "score": 0.5054,
+          "snippet": "8% of the under-65 population) who were without health insurance"
+        },
+        {
+          "doc_id": "54464985",
+          "title": "Rhode Island banking crisis",
+          "url": "https://en.wikipedia.org/?curid=54464985",
+          "source": "wikipedia",
+          "score": 0.3353,
+          "snippet": "state of Rhode Island's population lost access to funds in their bank accounts"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0314,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.6456563062257954,
+      "context_score": 0.35,
+      "llm_judge_score": 50.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+      "final_score": 0.6253,
+      "primary_verdict": "retrieved_evidence_partially_supports_claim",
+      "verdict": "retrieved_evidence_partially_supports_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=0.35, supervised_score=None, llm_support_score=50.0. Final score=0.6253. Baseline: Evidence: semantic support found (sim≈0.51). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 1 | Evidences: 3 | top_sim=0.505 LLM-as-judge: The text claims that two thirds to three quarters of people without health insurance in Rhode Island work, but the provided evidence only mentions the percentage of uninsured individuals in the US (30 million out of 273 million non-institutionalized persons under age 65), not specifically in Rhode Island. Additionally, there is no information about the employment status of these individuals.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "6225.json",
+        "url": null,
+        "created_at": null,
+        "label": "half-true",
+        "gold_label": "half-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0699,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0344,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0068,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "17565113",
+          "title": "Health insurance coverage in the United States",
+          "url": "https://en.wikipedia.org/?curid=17565113",
+          "source": "wikipedia",
+          "score": 0.5054,
+          "snippet": "In the United States, health insurance coverage is provided by several public and private sources. During 2019, the U.S. population was approximately 330 million, with 59 million people 65 years of age and over covered by the federal Medica..."
+        },
+        {
+          "doc_id": "54464985",
+          "title": "Rhode Island banking crisis",
+          "url": "https://en.wikipedia.org/?curid=54464985",
+          "source": "wikipedia",
+          "score": 0.3353,
+          "snippet": "The Rhode Island banking crisis took place in the early 1990s, when approximately a third of the U.S. state of Rhode Island's population lost access to funds in their bank accounts. The events were triggered by the failure of a Providence b..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 1.0
+      },
+      "llm_judge_raw_verdict": "partially_supported",
+      "p_llm": 0.5,
+      "llm_rationale": "The text claims that two thirds to three quarters of people without health insurance in Rhode Island work, but the provided evidence only mentions the percentage of uninsured individuals in the US (30 million out of 273 million non-institutionalized persons under age 65), not specifically in Rhode Island. Additionally, there is no information about the employment status of these individuals.",
+      "alignment": [
+        {
+          "claim": "Two thirds to three quarters of people without [health] insurance in Rhode Island work.",
+          "evidence_title": "Health insurance coverage in the United States",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=17565113",
+          "score": 0.5086
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Two thirds to three quarters of people without [health] insurance in Rhode Island work.",
+          "evidences": [
+            {
+              "title": "Health insurance coverage in the United States",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=17565113",
+              "score": 0.5086
+            },
+            {
+              "title": "Rhode Island banking crisis",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=54464985",
+              "score": 0.3883
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Two thirds to three quarters of people without [health] insurance in Rhode Island work.\". Retrieved evidence has high relevance. Sources: wikipedia · Health insurance coverage in the United States; wikipedia · Rhode Island banking crisis; WHO · WHO - Vaccines and misinformation. Quotes: \"8% of the under-65 population) who were without health insurance\" \"state of Rhode Island's population lost access to funds in their bank accounts\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_reliable",
+      "evidence_relevance_label": "strong_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 1 | Evidences: 3 | top_sim=0.505"
+    },
+    {
+      "original_text": "Congress has spent 66 of the first 100 days of this term in recess.",
+      "cleaned_text": "Congress has spent 66 of the first 100 days of this term in recess.",
+      "detected_language": "en",
+      "pivot_text": "Congress has spent 66 of the first 100 days of this term in recess.",
+      "extracted_claims": [
+        "Congress has spent 66 of the first 100 days of this term in recess."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "24827215",
+          "title": "Nomination and confirmation to the Supreme Court of the United States",
+          "url": "https://en.wikipedia.org/?curid=24827215",
+          "source": "wikipedia",
+          "score": 0.2305,
+          "snippet": "Since the mid 1950s, the average time from nomination to final Senate vote has been about 55 days"
+        },
+        {
+          "doc_id": "1629352",
+          "title": "Military budget of the United States",
+          "url": "https://en.wikipedia.org/?curid=1629352",
+          "source": "wikipedia",
+          "score": 0.1615,
+          "snippet": "The budget funds the six branches of the US military: the Army, Navy, Marine Corps, Coast Guard, Air Force, and Space Force"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0605,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.23). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.231 LLM-as-judge: None of the provided snippets mention anything about Congress's schedule or recess days.",
+      "limitations": [],
+      "metadata": {
+        "source": "liar",
+        "id": "7675.json",
+        "url": null,
+        "created_at": null,
+        "label": "mostly-true",
+        "gold_label": "mostly-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0414,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": -0.0214,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": -0.0558,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "24827215",
+          "title": "Nomination and confirmation to the Supreme Court of the United States",
+          "url": "https://en.wikipedia.org/?curid=24827215",
+          "source": "wikipedia",
+          "score": 0.2305,
+          "snippet": "The nomination and confirmation of justices to the Supreme Court of the United States involves several steps, the framework for which is set forth in the United States Constitution. Specifically, Article II, Section 2, Clause 2, provides th..."
+        },
+        {
+          "doc_id": "1629352",
+          "title": "Military budget of the United States",
+          "url": "https://en.wikipedia.org/?curid=1629352",
+          "source": "wikipedia",
+          "score": 0.1615,
+          "snippet": "The military budget of the United States is the largest portion of the discretionary federal budget allocated to the Department of Defense (DoD), or more broadly, the portion of the budget that goes to any military-related expenditures. It ..."
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided snippets mention anything about Congress's schedule or recess days.",
+      "alignment": [
+        {
+          "claim": "Congress has spent 66 of the first 100 days of this term in recess.",
+          "evidence_title": "Nomination and confirmation to the Supreme Court of the United States",
+          "evidence_source": "wikipedia",
+          "evidence_url": "https://en.wikipedia.org/?curid=24827215",
+          "score": 0.1765
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Congress has spent 66 of the first 100 days of this term in recess.",
+          "evidences": [
+            {
+              "title": "Nomination and confirmation to the Supreme Court of the United States",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=24827215",
+              "score": 0.1765
+            },
+            {
+              "title": "Military budget of the United States",
+              "source": "wikipedia",
+              "url": "https://en.wikipedia.org/?curid=1629352",
+              "score": 0.1582
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Congress has spent 66 of the first 100 days of this term in recess.\". Retrieved evidence has low relevance. Sources: wikipedia · Nomination and confirmation to the Supreme Court of the United States; wikipedia · Military budget of the United States; EUvsDisinfo · EU vs Disinfo - Overview. Quotes: \"Since the mid 1950s, the average time from nomination to final Senate vote has been about 55 days\" \"The budget funds the six branches of the US military: the Army, Navy, Marine Corps, Coast Guard, Air Force, and Space Force\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 1,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.231"
+    },
+    {
+      "original_text": "Mark Sharpe has lowered property taxes by 17 percent.",
+      "cleaned_text": "Mark Sharpe has lowered property taxes by 17 percent.",
+      "detected_language": "en",
+      "pivot_text": "Mark Sharpe has lowered property taxes by 17 percent.",
+      "extracted_claims": [
+        "Mark Sharpe has lowered property taxes by 17 percent."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+          "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "source": "newsapi",
+          "score": 0.0334,
+          "snippet": "PUBdokumen"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0148,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": -0.0035,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.03). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 1 | Evidences: 3 | top_sim=0.033 LLM-as-judge: None of the provided snippets mention Mark Sharpe lowering property taxes by 17 percent.",
+      "limitations": [
+        "Wikipedia retrieval failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Mark+Sharpe+has+lowered+property+taxes+by+17+percent.&srlimit=2&format=json",
+        "Wikidata retrieval failed: 429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mark+Sharpe+has+lowered+property+taxes+by+17+percent.&language=en&format=json&limit=2"
+      ],
+      "metadata": {
+        "source": "liar",
+        "id": "2255.json",
+        "url": null,
+        "created_at": null,
+        "label": "barely-true",
+        "gold_label": "barely-true",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": 0.0107,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        },
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0246,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        }
+      ],
+      "external_evidence": [
+        {
+          "doc_id": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+          "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "source": "newsapi",
+          "score": 0.0334,
+          "snippet": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUBdokumen.pub"
+        }
+      ],
+      "evidence_source_type": "local+external",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "None of the provided snippets mention Mark Sharpe lowering property taxes by 17 percent.",
+      "alignment": [
+        {
+          "claim": "Mark Sharpe has lowered property taxes by 17 percent.",
+          "evidence_title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+          "evidence_source": "newsapi",
+          "evidence_url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+          "score": 0.0334
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Mark Sharpe has lowered property taxes by 17 percent.",
+          "evidences": [
+            {
+              "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+              "source": "newsapi",
+              "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+              "score": 0.0334
+            },
+            {
+              "title": "Reuters - Fact check example",
+              "source": "Reuters",
+              "url": "https://example.org/reuters-factcheck",
+              "score": 0.0148
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Mark Sharpe has lowered property taxes by 17 percent.\". Retrieved evidence has low relevance. Sources: newsapi · The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB; Reuters · Reuters - Fact check example; WHO · WHO - Vaccines and misinformation. Quotes: \"PUBdokumen\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\" \"Misinformation can reduce uptake and increase preventable disease\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 1 | Evidences: 3 | top_sim=0.033"
+    },
+    {
+      "original_text": "Says Iowa Gov. Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+      "cleaned_text": "Says Iowa Gov. Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+      "detected_language": "en",
+      "pivot_text": "Says Iowa Gov. Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+      "extracted_claims": [
+        "Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+        "Says Iowa Gov."
+      ],
+      "retrieved_evidences": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0703,
+          "snippet": "Misinformation can reduce uptake and increase preventable disease"
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": 0.0027,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences"
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": -0.0336,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported"
+        }
+      ],
+      "baseline_score": 0.5,
+      "context_score": -0.3,
+      "llm_judge_score": 0.0,
+      "llm_judge_status": "llm_judge_completed",
+      "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+      "final_score": 0.355,
+      "primary_verdict": "retrieved_evidence_does_not_support_claim",
+      "verdict": "retrieved_evidence_does_not_support_claim",
+      "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.5, context_score=-0.3, supervised_score=None, llm_support_score=0.0. Final score=0.3550. Baseline: Evidence: weak semantic support (sim≈0.07). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 2 | Evidences: 3 | top_sim=0.070 LLM-as-judge: The provided sources do not mention Iowa Gov. Terry Branstad chartering a plane to remove young illegal immigrants from his state and take them back to Honduras.",
+      "limitations": [
+        "Wikipedia retrieval failed: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Terry+Branstad+chartered+a+plane+to+remove+124+young+illegal+immigrants+from+his+state+and+take+them+back+to+Honduras.&srlimit=2&format=json",
+        "Wikidata retrieval failed: 429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Terry+Branstad+chartered+a+plane+to+remove+124+young+illegal+immigrants+from+his+state+and+take+them+back+to+Honduras.&language=en&format=json&limit=2"
+      ],
+      "metadata": {
+        "source": "liar",
+        "id": "9827.json",
+        "url": null,
+        "created_at": null,
+        "label": "pants-fire",
+        "gold_label": "pants-fire",
+        "like_count": 0,
+        "retweet_count": 0,
+        "translation_used": false,
+        "translation_mode": "off",
+        "hashtags": [],
+        "mentions": [],
+        "url_domains": [],
+        "url_categories": [],
+        "url_count": 0,
+        "emoji_count": 0
+      },
+      "local_evidence": [
+        {
+          "doc_id": "e1",
+          "title": "WHO - Vaccines and misinformation",
+          "url": "https://example.org/who-vaccines",
+          "source": "WHO",
+          "score": 0.0253,
+          "snippet": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease."
+        },
+        {
+          "doc_id": "e2",
+          "title": "EU vs Disinfo - Overview",
+          "url": "https://example.org/euvsdisinfo",
+          "source": "EUvsDisinfo",
+          "score": -0.0113,
+          "snippet": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences."
+        },
+        {
+          "doc_id": "e3",
+          "title": "Reuters - Fact check example",
+          "url": "https://example.org/reuters-factcheck",
+          "source": "Reuters",
+          "score": -0.0156,
+          "snippet": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported."
+        }
+      ],
+      "external_evidence": [],
+      "evidence_source_type": "local",
+      "baseline_features": {
+        "emotive_terms": 0.0,
+        "absolutes": 0.0,
+        "many_exclamations": 0.0,
+        "allcaps": 0.0,
+        "has_url": 0.0,
+        "hashtag_norm": 0.0,
+        "mention_norm": 0.0,
+        "emoji_norm": 0.0,
+        "url_news": 0.0,
+        "url_social": 0.0,
+        "engagement_log": 0.0,
+        "evidence_support": 0.0
+      },
+      "llm_judge_raw_verdict": "not_supported",
+      "p_llm": 0.0,
+      "llm_rationale": "The provided sources do not mention Iowa Gov. Terry Branstad chartering a plane to remove young illegal immigrants from his state and take them back to Honduras.",
+      "alignment": [
+        {
+          "claim": "Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+          "evidence_title": "WHO - Vaccines and misinformation",
+          "evidence_source": "WHO",
+          "evidence_url": "https://example.org/who-vaccines",
+          "score": 0.0703
+        },
+        {
+          "claim": "Says Iowa Gov.",
+          "evidence_title": "WHO - Vaccines and misinformation",
+          "evidence_source": "WHO",
+          "evidence_url": "https://example.org/who-vaccines",
+          "score": 0.1484
+        }
+      ],
+      "alignment_topk": [
+        {
+          "claim": "Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+          "evidences": [
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.0703
+            },
+            {
+              "title": "EU vs Disinfo - Overview",
+              "source": "EUvsDisinfo",
+              "url": "https://example.org/euvsdisinfo",
+              "score": 0.0027
+            }
+          ]
+        },
+        {
+          "claim": "Says Iowa Gov.",
+          "evidences": [
+            {
+              "title": "WHO - Vaccines and misinformation",
+              "source": "WHO",
+              "url": "https://example.org/who-vaccines",
+              "score": 0.1484
+            },
+            {
+              "title": "EU vs Disinfo - Overview",
+              "source": "EUvsDisinfo",
+              "url": "https://example.org/euvsdisinfo",
+              "score": 0.1228
+            }
+          ]
+        }
+      ],
+      "grounded_response": "Main claim: \"Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.\". Retrieved evidence has low relevance. Sources: WHO · WHO - Vaccines and misinformation; EUvsDisinfo · EU vs Disinfo - Overview; Reuters · Reuters - Fact check example. Quotes: \"Misinformation can reduce uptake and increase preventable disease\" \"Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences\" \"A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported\"",
+      "score_verdict": "score_indicates_likely_unreliable",
+      "evidence_relevance_label": "weak_or_missing_retrieved_context",
+      "label_bin": 0,
+      "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 2 | Evidences: 3 | top_sim=0.070"
+    }
+  ]
+}

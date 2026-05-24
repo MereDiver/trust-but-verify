@@ -1,0 +1,62 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.Rhistory
+.RData
+.Rproj.user/
+.idea/
+.vscode/
+
+# Runtime caches and temporary files
+.cache/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.log
+
+# Large/regenerable model artifacts
+data/models/*.joblib
+
+# Full third-party datasets are not redistributed by default.
+# Keep the folder structure and small curated examples only.
+data/datasets/**
+!data/datasets/
+!data/datasets/**/
+!data/datasets/**/.gitkeep
+!data/datasets/multilang/test.jsonl
+
+# Local evidence examples are small and can be versioned.
+!data/evidence/
+!data/evidence/**
+!data/mock_tweets.jsonl
+
+# Generated experiment outputs.
+# Keep already curated example files intentionally if they are committed,
+# but avoid accidentally adding future bulky runs.
+outputs/*.csv
+outputs/*.json
+outputs/*.DS_Store
+!outputs/example_results/
+!outputs/example_results/*.csv
+!outputs/example_results/*.json

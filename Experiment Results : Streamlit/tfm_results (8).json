@@ -1,0 +1,218 @@
+[
+  {
+    "original_text": "הנחיתי יחד עם שר הביטחון ישראל כ\"ץ לתקוף כעת בביירות את מפקד כוח רדואן בארגון הטרור חיזבאללה כדי להביא לסיכולו.\n\nמחבלי רדואן אחראים לירי לעבר יישובים ישראלים ופגיעה בחיילי צה\"ל.\n\nלאף מחבל אין חסינות - ידה הארוכה של ישראל תשיג כל אויב ומרצח.\n\nהבטחנו להביא ביטחון לתושבי הצפון - כך",
+    "cleaned_text": "הנחיתי יחד עם שר הביטחון ישראל כ\"ץ לתקוף כעת בביירות את מפקד כוח רדואן בארגון הטרור חיזבאללה כדי להביא לסיכולו. מחבלי רדואן אחראים לירי לעבר יישובים ישראלים ופגיעה בחיילי צה\"ל. לאף מחבל אין חסינות - ידה הארוכה של ישראל תשיג כל אויב ומרצח. הבטחנו להביא ביטחון לתושבי הצפון - כך",
+    "detected_language": "he",
+    "pivot_text": "Together with Defense Minister Israel Katz, I instructed to attack the commander of the Radwan force in the Hezbollah terrorist organization in Beirut now in order to thwart him. The Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers. No terrorist has immunity - Israel's long hand will catch every enemy and murderer. We promised to bring security to the residents of the north - like this",
+    "extracted_claims": [
+      "The Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers.",
+      "Together with Defense Minister Israel Katz, I instructed to attack the commander of the Radwan force in the Hezbollah terrorist organization in Beirut now in order to thwart him."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+        "title": "Israel bombs Beirut’s southern suburb as it targets Radwan Force commander",
+        "url": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+        "source": "newsapi",
+        "score": 0.6133,
+        "snippet": "This is a breaking news story"
+      },
+      {
+        "doc_id": "7326711",
+        "title": "List of Israeli assassinations",
+        "url": "https://en.wikipedia.org/?curid=7326711",
+        "source": "wikipedia",
+        "score": 0.5412,
+        "snippet": "It includes attempts against individuals who were reportedly (or confirmed to have been) specifically targeted by various Israeli security, intelligence and law enforcement agencies, including the Israel Defense Forces and the Mossad"
+      },
+      {
+        "doc_id": "75005425",
+        "title": "Hezbollah–Israel conflict (2023–present)",
+        "url": "https://en.wikipedia.org/?curid=75005425",
+        "source": "wikipedia",
+        "score": 0.4453,
+        "snippet": "Israel retaliated by launching drone strikes and artillery shells at Hezbollah positions"
+      }
+    ],
+    "baseline_score": 0.6899744811276125,
+    "context_score": 0.35,
+    "llm_judge_score": 80.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+    "final_score": 0.7075,
+    "primary_verdict": "retrieved_evidence_partially_supports_claim",
+    "verdict": "retrieved_evidence_partially_supports_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.69, context_score=0.35, supervised_score=None, llm_support_score=80.0. Final score=0.7075. Baseline: Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: semantic support found (sim≈0.61). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 2 | Evidences: 3 | top_sim=0.613 LLM-as-judge: The text claims that the Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers, which is partially supported by evidence from Wikipedia (Snippet: 'An ongoing conflict between the Lebanese militant group Hezbollah and Israel began on 8 October 2023...'). However, the text also claims that together with Defense Minister Israel Katz, they instructed to attack the commander of the Radwan force in Beirut now, which is not directly supported by any evidence. The newsapi source only mentions an attack on the Radwan Force commander but does not confirm the involvement of the speaker or Defense Minister Israel Katz.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2052075026493690258",
+      "created_at": "2026-05-06T17:16:26.000Z",
+      "like_count": 9777,
+      "retweet_count": 1443,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [],
+      "url_categories": [],
+      "url_count": 0,
+      "emoji_count": 0,
+      "sentiment_label": "neg",
+      "sentiment_score": -0.8577,
+      "entities": [
+        {
+          "text": "Defense",
+          "label": "ORG"
+        },
+        {
+          "text": "Israel Katz",
+          "label": "PERSON"
+        },
+        {
+          "text": "Radwan",
+          "label": "PERSON"
+        },
+        {
+          "text": "Hezbollah",
+          "label": "ORG"
+        },
+        {
+          "text": "Beirut",
+          "label": "GPE"
+        },
+        {
+          "text": "Radwan",
+          "label": "PERSON"
+        },
+        {
+          "text": "Israeli",
+          "label": "NORP"
+        },
+        {
+          "text": "Israel",
+          "label": "GPE"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "75005425",
+        "title": "Hezbollah–Israel conflict (2023–present)",
+        "url": "https://en.wikipedia.org/?curid=75005425",
+        "source": "wikipedia",
+        "score": 0.4453,
+        "snippet": "An ongoing conflict between the Lebanese militant group Hezbollah and Israel began on 8 October 2023, when Hezbollah launched rockets and artillery at Israeli positions following Hamas's October 7 attacks on Israel. The conflict escalated i..."
+      },
+      {
+        "doc_id": "7326711",
+        "title": "List of Israeli assassinations",
+        "url": "https://en.wikipedia.org/?curid=7326711",
+        "source": "wikipedia",
+        "score": 0.5412,
+        "snippet": "The following is a list of alleged and confirmed assassinations reported to have been conducted by the State of Israel. It includes attempts against individuals who were reportedly (or confirmed to have been) specifically targeted by variou..."
+      },
+      {
+        "doc_id": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+        "title": "Israel bombs Beirut’s southern suburb as it targets Radwan Force commander",
+        "url": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+        "source": "newsapi",
+        "score": 0.6133,
+        "snippet": "This is a breaking news story."
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 0.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 1.0
+    },
+    "llm_judge_raw_verdict": "partially_supported",
+    "p_llm": 0.8,
+    "llm_rationale": "The text claims that the Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers, which is partially supported by evidence from Wikipedia (Snippet: 'An ongoing conflict between the Lebanese militant group Hezbollah and Israel began on 8 October 2023...'). However, the text also claims that together with Defense Minister Israel Katz, they instructed to attack the commander of the Radwan force in Beirut now, which is not directly supported by any evidence. The newsapi source only mentions an attack on the Radwan Force commander but does not confirm the involvement of the speaker or Defense Minister Israel Katz.",
+    "alignment": [
+      {
+        "claim": "The Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers.",
+        "evidence_title": "Israel bombs Beirut’s southern suburb as it targets Radwan Force commander",
+        "evidence_source": "newsapi",
+        "evidence_url": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+        "score": 0.6133
+      },
+      {
+        "claim": "Together with Defense Minister Israel Katz, I instructed to attack the commander of the Radwan force in the Hezbollah terrorist organization in Beirut now in order to thwart him.",
+        "evidence_title": "Israel bombs Beirut’s southern suburb as it targets Radwan Force commander",
+        "evidence_source": "newsapi",
+        "evidence_url": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+        "score": 0.6481
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "The Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers.",
+        "evidences": [
+          {
+            "title": "Israel bombs Beirut’s southern suburb as it targets Radwan Force commander",
+            "source": "newsapi",
+            "url": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+            "score": 0.6133
+          },
+          {
+            "title": "List of Israeli assassinations",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=7326711",
+            "score": 0.4978
+          }
+        ]
+      },
+      {
+        "claim": "Together with Defense Minister Israel Katz, I instructed to attack the commander of the Radwan force in the Hezbollah terrorist organization in Beirut now in order to thwart him.",
+        "evidences": [
+          {
+            "title": "Israel bombs Beirut’s southern suburb as it targets Radwan Force commander",
+            "source": "newsapi",
+            "url": "https://www.aljazeera.com/news/2026/5/6/israel-bombs-beiruts-southern-suburb-as-it-targets-radwan-force-commander",
+            "score": 0.6481
+          },
+          {
+            "title": "Hezbollah–Israel conflict (2023–present)",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=75005425",
+            "score": 0.4364
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"The Radwan terrorists are responsible for shooting at Israeli settlements and harming IDF soldiers.\". Retrieved evidence has high relevance. Sources: newsapi · Israel bombs Beirut’s southern suburb as it targets Radwan Force commander; wikipedia · List of Israeli assassinations; wikipedia · Hezbollah–Israel conflict (2023–present). Quotes: \"This is a breaking news story\" \"It includes attempts against individuals who were reportedly (or confirmed to have been) specifically targeted by various Israeli security, intelligence and law enforcement agencies, including the Israel Defense Forces and the Mossad\" \"Israel retaliated by launching drone strikes and artillery shells at Hezbollah positions\"",
+    "score_verdict": "score_indicates_likely_reliable",
+    "evidence_relevance_label": "strong_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 2 | Evidences: 3 | top_sim=0.613"
+  }
+]

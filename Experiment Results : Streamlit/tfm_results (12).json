@@ -1,0 +1,186 @@
+[
+  {
+    "original_text": "Decían que si subíamos el SMI destruiríamos la economía. Se equivocaron.\n\nEspaña se convierte en referencia y marca el camino. Las medidas funcionan, vamos a seguir subiendo el SMI. \nhttps://t.co/NqxNpmiosS",
+    "cleaned_text": "Decían que si subíamos el SMI destruiríamos la economía. Se equivocaron. España se convierte en referencia y marca el camino. Las medidas funcionan, vamos a seguir subiendo el SMI.",
+    "detected_language": "es",
+    "pivot_text": "They said that if we raised the SMI we would destroy the economy. They were wrong. Spain becomes a reference and leads the way. The measures work, we are going to continue raising the SMI.",
+    "extracted_claims": [
+      "The measures work, we are going to continue raising the SMI.",
+      "They were wrong."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "18862",
+        "title": "Minimum wage",
+        "url": "https://en.wikipedia.org/?curid=18862",
+        "source": "wikipedia",
+        "score": 0.077,
+        "snippet": "[and] will be pushed into the ranks of the unemployed\""
+      },
+      {
+        "doc_id": "187562",
+        "title": "Brian Wilson Presents Smile",
+        "url": "https://en.wikipedia.org/?curid=187562",
+        "source": "wikipedia",
+        "score": -0.0433,
+        "snippet": "S"
+      }
+    ],
+    "baseline_score": 0.6456563062257954,
+    "context_score": -0.3,
+    "llm_judge_score": 50.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+    "final_score": 0.5278,
+    "primary_verdict": "retrieved_evidence_partially_supports_claim",
+    "verdict": "retrieved_evidence_partially_supports_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=-0.3, supervised_score=None, llm_support_score=50.0. Final score=0.5278. Baseline: Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: weak semantic support (sim≈0.08). Evidence relevance: Penalty: retrieved evidence has low similarity (weak context). Claims: 2 | Evidences: 2 | top_sim=0.077 LLM-as-judge: The text claims that 'Las medidas funcionan' (the measures work), but there is no direct evidence to support this claim in the provided snippets. However, it can be inferred from the first snippet that minimum wage policies can have varying effects on companies and economies, which might suggest that some measures could be effective. The second snippet has no relevance to the topic.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "1879870047298216328",
+      "created_at": "2025-01-16T12:35:20.000Z",
+      "like_count": 750,
+      "retweet_count": 213,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "neg",
+      "sentiment_score": -0.765,
+      "entities": [
+        {
+          "text": "SMI",
+          "label": "ORG"
+        },
+        {
+          "text": "Spain",
+          "label": "GPE"
+        },
+        {
+          "text": "SMI",
+          "label": "ORG"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "187562",
+        "title": "Brian Wilson Presents Smile",
+        "url": "https://en.wikipedia.org/?curid=187562",
+        "source": "wikipedia",
+        "score": -0.0433,
+        "snippet": "Brian Wilson Presents Smile (also referred to as Smile or the abbreviation BWPS) is the fifth studio album by American musician Brian Wilson, released on September 28, 2004 by Nonesuch (Brimel/Rhino for the vinyl 2LP version). It features a..."
+      },
+      {
+        "doc_id": "18862",
+        "title": "Minimum wage",
+        "url": "https://en.wikipedia.org/?curid=18862",
+        "source": "wikipedia",
+        "score": 0.077,
+        "snippet": "A minimum wage is the lowest remuneration that employers can legally pay their employees—the price floor below which employees may not sell their labor. Most countries had introduced minimum wage legislation by the end of the 20th century. ..."
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 0.0
+    },
+    "llm_judge_raw_verdict": "partially_supported",
+    "p_llm": 0.5,
+    "llm_rationale": "The text claims that 'Las medidas funcionan' (the measures work), but there is no direct evidence to support this claim in the provided snippets. However, it can be inferred from the first snippet that minimum wage policies can have varying effects on companies and economies, which might suggest that some measures could be effective. The second snippet has no relevance to the topic.",
+    "alignment": [
+      {
+        "claim": "The measures work, we are going to continue raising the SMI.",
+        "evidence_title": "Minimum wage",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=18862",
+        "score": 0.051
+      },
+      {
+        "claim": "They were wrong.",
+        "evidence_title": "Brian Wilson Presents Smile",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=187562",
+        "score": -0.014
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "The measures work, we are going to continue raising the SMI.",
+        "evidences": [
+          {
+            "title": "Minimum wage",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=18862",
+            "score": 0.051
+          },
+          {
+            "title": "Brian Wilson Presents Smile",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=187562",
+            "score": -0.0355
+          }
+        ]
+      },
+      {
+        "claim": "They were wrong.",
+        "evidences": [
+          {
+            "title": "Brian Wilson Presents Smile",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=187562",
+            "score": -0.014
+          },
+          {
+            "title": "Minimum wage",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=18862",
+            "score": -0.0195
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"The measures work, we are going to continue raising the SMI.\". Retrieved evidence has low relevance. Sources: wikipedia · Minimum wage; wikipedia · Brian Wilson Presents Smile. Quotes: \"[and] will be pushed into the ranks of the unemployed\"\" \"S\"",
+    "score_verdict": "score_indicates_uncertain",
+    "evidence_relevance_label": "weak_or_missing_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Penalty: retrieved evidence has low similarity (weak context). | Claims: 2 | Evidences: 2 | top_sim=0.077"
+  }
+]

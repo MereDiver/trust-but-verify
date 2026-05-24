@@ -1,0 +1,210 @@
+[
+  {
+    "original_text": "Hoy se cumple un año del mayor apagón de Europa. Los ciudadanos hemos pagado 1.000 millones más en la factura eléctrica.\n\nCuatro responsables. Ninguna dimisión. https://t.co/iLmQk5FiLV",
+    "cleaned_text": "Hoy se cumple un año del mayor apagón de Europa. Los ciudadanos hemos pagado 1.000 millones más en la factura eléctrica. Cuatro responsables. Ninguna dimisión.",
+    "detected_language": "es",
+    "pivot_text": "Today marks one year since the biggest blackout in Europe. We citizens have paid 1,000 million more on the electricity bill. Four responsible. No resignation.",
+    "extracted_claims": [
+      "Today marks one year since the biggest blackout in Europe.",
+      "We citizens have paid 1,000 million more on the electricity bill."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "4132613",
+        "title": "Blackout (Britney Spears album)",
+        "url": "https://en.wikipedia.org/?curid=4132613",
+        "source": "wikipedia",
+        "score": 0.2511,
+        "snippet": "Blackout later received platinum certifications from Australia, Canada, Ireland, Poland, Russia, the United Kingdom, and the United States"
+      },
+      {
+        "doc_id": "79503",
+        "title": "Scorpions (band)",
+        "url": "https://en.wikipedia.org/?curid=79503",
+        "source": "wikipedia",
+        "score": 0.0392,
+        "snippet": "One of their most recognized hits is \"Wind of Change\" (from Crazy World), a symbolic anthem of the political changes in Eastern Europe in the late 1980s and early 1990s and the fall of the Berlin Wall, and it remains as one of the best-sell..."
+      },
+      {
+        "doc_id": "https://wattsupwiththat.com/2026/04/13/weekly-climate-and-energy-news-roundup-686/",
+        "title": "Weekly Climate and Energy News Roundup #686",
+        "url": "https://wattsupwiththat.com/2026/04/13/weekly-climate-and-energy-news-roundup-686/",
+        "source": "newsapi",
+        "score": 0.0252,
+        "snippet": "” — Richard Feynman, The Meaning of It All: Thoughts of a Citizen-Scientist (1998)"
+      }
+    ],
+    "baseline_score": 0.6456563062257954,
+    "context_score": 0.1,
+    "llm_judge_score": 0.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+    "final_score": 0.4878,
+    "primary_verdict": "retrieved_evidence_does_not_support_claim",
+    "verdict": "retrieved_evidence_does_not_support_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=0.1, supervised_score=None, llm_support_score=0.0. Final score=0.4878. Baseline: Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: weak semantic support (sim≈0.25). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 2 | Evidences: 3 | top_sim=0.251 LLM-as-judge: None of the provided evidence mentions a blackout in Europe, electricity bills, or any related information.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2048998143291772930",
+      "created_at": "2026-04-28T05:30:00.000Z",
+      "like_count": 2185,
+      "retweet_count": 1055,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "pos",
+      "sentiment_score": 0.4919,
+      "entities": [
+        {
+          "text": "Today",
+          "label": "DATE"
+        },
+        {
+          "text": "one year",
+          "label": "DATE"
+        },
+        {
+          "text": "Europe",
+          "label": "LOC"
+        },
+        {
+          "text": "1,000 million",
+          "label": "CARDINAL"
+        },
+        {
+          "text": "Four",
+          "label": "CARDINAL"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "4132613",
+        "title": "Blackout (Britney Spears album)",
+        "url": "https://en.wikipedia.org/?curid=4132613",
+        "source": "wikipedia",
+        "score": 0.2511,
+        "snippet": "Blackout is the fifth studio album by American singer Britney Spears. It was released on October 25, 2007, by Jive Records. Its production and release occurred as Spears' personal struggles were highly publicized and overshadowed her profes..."
+      },
+      {
+        "doc_id": "79503",
+        "title": "Scorpions (band)",
+        "url": "https://en.wikipedia.org/?curid=79503",
+        "source": "wikipedia",
+        "score": 0.0392,
+        "snippet": "Scorpions are a German hard rock and heavy metal band formed in Hanover in 1965 by guitarist Rudolf Schenker. The longest-running and most successful line-up of the band included Schenker, Klaus Meine (vocals), Matthias Jabs (lead guitar), ..."
+      },
+      {
+        "doc_id": "https://wattsupwiththat.com/2026/04/13/weekly-climate-and-energy-news-roundup-686/",
+        "title": "Weekly Climate and Energy News Roundup #686",
+        "url": "https://wattsupwiththat.com/2026/04/13/weekly-climate-and-energy-news-roundup-686/",
+        "source": "newsapi",
+        "score": 0.0252,
+        "snippet": "“All other aspects and characteristics of science can be understood directly when we understand that observation is the ultimate and final judge of the truth of an idea.” — Richard Feynman, The Meaning of It All: Thoughts of a Citizen-Scien..."
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 0.0
+    },
+    "llm_judge_raw_verdict": "not_supported",
+    "p_llm": 0.0,
+    "llm_rationale": "None of the provided evidence mentions a blackout in Europe, electricity bills, or any related information.",
+    "alignment": [
+      {
+        "claim": "Today marks one year since the biggest blackout in Europe.",
+        "evidence_title": "Blackout (Britney Spears album)",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=4132613",
+        "score": 0.2351
+      },
+      {
+        "claim": "We citizens have paid 1,000 million more on the electricity bill.",
+        "evidence_title": "Weekly Climate and Energy News Roundup #686",
+        "evidence_source": "newsapi",
+        "evidence_url": "https://wattsupwiththat.com/2026/04/13/weekly-climate-and-energy-news-roundup-686/",
+        "score": 0.1569
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "Today marks one year since the biggest blackout in Europe.",
+        "evidences": [
+          {
+            "title": "Blackout (Britney Spears album)",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=4132613",
+            "score": 0.2351
+          },
+          {
+            "title": "Scorpions (band)",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=79503",
+            "score": 0.0565
+          }
+        ]
+      },
+      {
+        "claim": "We citizens have paid 1,000 million more on the electricity bill.",
+        "evidences": [
+          {
+            "title": "Weekly Climate and Energy News Roundup #686",
+            "source": "newsapi",
+            "url": "https://wattsupwiththat.com/2026/04/13/weekly-climate-and-energy-news-roundup-686/",
+            "score": 0.1569
+          },
+          {
+            "title": "Blackout (Britney Spears album)",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=4132613",
+            "score": 0.0234
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"Today marks one year since the biggest blackout in Europe.\". Retrieved evidence has moderate relevance. Sources: wikipedia · Blackout (Britney Spears album); wikipedia · Scorpions (band); newsapi · Weekly Climate and Energy News Roundup #686. Quotes: \"Blackout later received platinum certifications from Australia, Canada, Ireland, Poland, Russia, the United Kingdom, and the United States\" \"One of their most recognized hits is \"Wind of Change\" (from Crazy World), a symbolic anthem of the political changes in Eastern Europe in the late 1980s and early 1990s and the fall of the Berlin Wall, and it remains as one of the best-sell...\" \"” — Richard Feynman, The Meaning of It All: Thoughts of a Citizen-Scientist (1998)\"",
+    "score_verdict": "score_indicates_uncertain",
+    "evidence_relevance_label": "moderate_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 2 | Evidences: 3 | top_sim=0.251"
+  }
+]

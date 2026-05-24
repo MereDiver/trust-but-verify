@@ -1,0 +1,169 @@
+[
+  {
+    "original_text": "Hitler was a socialist, therefore all socialists are Hitler",
+    "cleaned_text": "Hitler was a socialist, therefore all socialists are Hitler",
+    "detected_language": "en",
+    "pivot_text": "Hitler was a socialist, therefore all socialists are Hitler",
+    "extracted_claims": [
+      "Hitler was a socialist, therefore all socialists are Hitler"
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "https://www.snopes.com/fact-check/hitler-nazis-capitalist-system/",
+        "title": "FACT CHECK: Did Adolf Hitler Say That Nazis Are 'Mortal Enemies ...",
+        "url": "https://www.snopes.com/fact-check/hitler-nazis-capitalist-system/",
+        "source": "factcheck:Snopes.com",
+        "score": 0.7161,
+        "snippet": "Adolf Hitler was a “leftist” who stated that Nazis “are socialists [and] mortal enemies of the present capitalist economic system"
+      },
+      {
+        "doc_id": "2731583",
+        "title": "Adolf Hitler",
+        "url": "https://en.wikipedia.org/?curid=2731583",
+        "source": "wikipedia",
+        "score": 0.4979,
+        "snippet": "He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934"
+      },
+      {
+        "doc_id": "5287573",
+        "title": "Religious views of Adolf Hitler",
+        "url": "https://en.wikipedia.org/?curid=5287573",
+        "source": "wikipedia",
+        "score": 0.4437,
+        "snippet": "The religious beliefs of Adolf Hitler, the dictator of Nazi Germany from 1933 to 1945, have been a matter of debate"
+      }
+    ],
+    "baseline_score": 0.6899744811276125,
+    "context_score": 0.35,
+    "llm_judge_score": 0.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+    "final_score": 0.5475,
+    "primary_verdict": "retrieved_evidence_does_not_support_claim",
+    "verdict": "retrieved_evidence_does_not_support_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.69, context_score=0.35, supervised_score=None, llm_support_score=0.0. Final score=0.5475. Baseline: Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: semantic support found (sim≈0.72). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 1 | Evidences: 3 | top_sim=0.716 LLM-as-judge: The text claims that 'Hitler was a socialist, therefore all socialists are Hitler', but the provided evidence only shows that Hitler referred to himself as a socialist and did not provide any information about his views on socialism or its implications. The evidence does not support the conclusion that all socialists are Hitler.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2052629745616163036",
+      "created_at": "2026-05-08T06:00:42.000Z",
+      "like_count": 652330,
+      "retweet_count": 75308,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": false,
+      "translation_mode": "off",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [],
+      "url_categories": [],
+      "url_count": 0,
+      "emoji_count": 0,
+      "sentiment_label": "neu",
+      "sentiment_score": 0.0,
+      "entities": [
+        {
+          "text": "Hitler",
+          "label": "PERSON"
+        },
+        {
+          "text": "Hitler",
+          "label": "PERSON"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "5287573",
+        "title": "Religious views of Adolf Hitler",
+        "url": "https://en.wikipedia.org/?curid=5287573",
+        "source": "wikipedia",
+        "score": 0.4437,
+        "snippet": "The religious beliefs of Adolf Hitler, the dictator of Nazi Germany from 1933 to 1945, have been a matter of debate.\nHis opinions regarding religious matters changed considerably over time. During the beginning of his political career, Hitl..."
+      },
+      {
+        "doc_id": "2731583",
+        "title": "Adolf Hitler",
+        "url": "https://en.wikipedia.org/?curid=2731583",
+        "source": "wikipedia",
+        "score": 0.4979,
+        "snippet": "Adolf Hitler (20 April 1889 – 30 April 1945) was an Austrian-born  German politician who was the dictator of Germany during the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the cha..."
+      },
+      {
+        "doc_id": "https://www.snopes.com/fact-check/hitler-nazis-capitalist-system/",
+        "title": "FACT CHECK: Did Adolf Hitler Say That Nazis Are 'Mortal Enemies ...",
+        "url": "https://www.snopes.com/fact-check/hitler-nazis-capitalist-system/",
+        "source": "factcheck:Snopes.com",
+        "score": 0.7161,
+        "snippet": "Adolf Hitler was a “leftist” who stated that Nazis “are socialists [and] mortal enemies of the present capitalist economic system.”"
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 0.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 1.0
+    },
+    "llm_judge_raw_verdict": "not_supported",
+    "p_llm": 0.0,
+    "llm_rationale": "The text claims that 'Hitler was a socialist, therefore all socialists are Hitler', but the provided evidence only shows that Hitler referred to himself as a socialist and did not provide any information about his views on socialism or its implications. The evidence does not support the conclusion that all socialists are Hitler.",
+    "alignment": [
+      {
+        "claim": "Hitler was a socialist, therefore all socialists are Hitler",
+        "evidence_title": "FACT CHECK: Did Adolf Hitler Say That Nazis Are 'Mortal Enemies ...",
+        "evidence_source": "factcheck:Snopes.com",
+        "evidence_url": "https://www.snopes.com/fact-check/hitler-nazis-capitalist-system/",
+        "score": 0.7161
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "Hitler was a socialist, therefore all socialists are Hitler",
+        "evidences": [
+          {
+            "title": "FACT CHECK: Did Adolf Hitler Say That Nazis Are 'Mortal Enemies ...",
+            "source": "factcheck:Snopes.com",
+            "url": "https://www.snopes.com/fact-check/hitler-nazis-capitalist-system/",
+            "score": 0.7161
+          },
+          {
+            "title": "Adolf Hitler",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=2731583",
+            "score": 0.498
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"Hitler was a socialist, therefore all socialists are Hitler\". Retrieved evidence has high relevance. Sources: factcheck:Snopes.com · FACT CHECK: Did Adolf Hitler Say That Nazis Are 'Mortal Enemies ...; wikipedia · Adolf Hitler; wikipedia · Religious views of Adolf Hitler. Quotes: \"Adolf Hitler was a “leftist” who stated that Nazis “are socialists [and] mortal enemies of the present capitalist economic system\" \"He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934\" \"The religious beliefs of Adolf Hitler, the dictator of Nazi Germany from 1933 to 1945, have been a matter of debate\"",
+    "score_verdict": "score_indicates_uncertain",
+    "evidence_relevance_label": "strong_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 1 | Evidences: 3 | top_sim=0.716"
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "original_text": "Las ayudas al alquiler o las viviendas sociales son para casos como este. Ni un español sin casa. Ni un extranjero beneficiario de vivienda pública mientras haya españoles en la calle.\n\nNo nos cansaremos de decirlo: PRIORIDAD NACIONAL https://t.co/Y91vrRgGTv",
+    "cleaned_text": "Las ayudas al alquiler o las viviendas sociales son para casos como este. Ni un español sin casa. Ni un extranjero beneficiario de vivienda pública mientras haya españoles en la calle. No nos cansaremos de decirlo: PRIORIDAD NACIONAL",
+    "detected_language": "es",
+    "pivot_text": "Rental aid or social housing are for cases like this. Not even a Spaniard without a home. Not a foreigner benefiting from public housing as long as there are Spaniards on the street. We will not tire of saying it: NATIONAL PRIORITY",
+    "extracted_claims": [
+      "Rental aid or social housing are for cases like this.",
+      "Not a foreigner benefiting from public housing as long as there are Spaniards on the street."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "3531662",
+        "title": "Affordable housing",
+        "url": "https://en.wikipedia.org/?curid=3531662",
+        "source": "wikipedia",
+        "score": 0.4759,
+        "snippet": "Demand for affordable housing is generally associated with a decrease in housing affordability, such as rent increases, in addition to increased homelessness"
+      },
+      {
+        "doc_id": "https://newrepublic.com/article/209860/millions-risk-losing-rental-assistance-new-trump-rule",
+        "title": "New Trump Rule Puts Millions at Risk of Losing Rental Assistance",
+        "url": "https://newrepublic.com/article/209860/millions-risk-losing-rental-assistance-new-trump-rule",
+        "source": "newsapi",
+        "score": 0.4726,
+        "snippet": "The Trump administration is proposing a rule that would upend the way federal rental assistance is administered"
+      },
+      {
+        "doc_id": "177912",
+        "title": "Public housing",
+        "url": "https://en.wikipedia.org/?curid=177912",
+        "source": "wikipedia",
+        "score": 0.46,
+        "snippet": "One can regard social housing as a potential remedy for housing inequality"
+      }
+    ],
+    "baseline_score": 0.6681877721681662,
+    "context_score": 0.35,
+    "llm_judge_score": 80.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+    "final_score": 0.6966,
+    "primary_verdict": "retrieved_evidence_partially_supports_claim",
+    "verdict": "retrieved_evidence_partially_supports_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6682, context_score=0.35, supervised_score=None, llm_support_score=80.0. Final score=0.6966. Baseline: Penalty: all-caps words detected (baseline). Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: semantic support found (sim≈0.48). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 2 | Evidences: 3 | top_sim=0.476 LLM-as-judge: The text claims that rental aid or social housing are for cases like this, implying that there is a specific case in mind. However, the evidence does not provide any information about a specific case. The second claim, 'Not a foreigner benefiting from public housing as long as there are Spaniards on the street', is partially supported by the fact that public housing is subsidized or affordable housing provided to those who meet certain criteria (e.g., means-testing or administrative measures of housing needs). However, the evidence does not provide any information about prioritizing Spanish citizens over foreigners in need of public housing.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2052436150699127139",
+      "created_at": "2026-05-07T17:11:25.000Z",
+      "like_count": 7966,
+      "retweet_count": 3530,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "pos",
+      "sentiment_score": 0.3612,
+      "entities": [
+        {
+          "text": "Spaniard",
+          "label": "NORP"
+        },
+        {
+          "text": "Spaniards",
+          "label": "NORP"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "3531662",
+        "title": "Affordable housing",
+        "url": "https://en.wikipedia.org/?curid=3531662",
+        "source": "wikipedia",
+        "score": 0.4759,
+        "snippet": "Affordable housing is housing which is deemed affordable to those with a household income at or below the median, as rated by the national government or a local government by a recognized housing affordability index. Most of the literature ..."
+      },
+      {
+        "doc_id": "177912",
+        "title": "Public housing",
+        "url": "https://en.wikipedia.org/?curid=177912",
+        "source": "wikipedia",
+        "score": 0.46,
+        "snippet": "Public housing, also known as social housing, is subsidized or affordable housing provided in buildings that are usually owned and managed by local government, central government, nonprofit organizations or a combination thereof. The detail..."
+      },
+      {
+        "doc_id": "https://gothamist.com/news/homeless-women-sought-shelter-in-nyc-they-found-chronic-violence-and-dysfunction",
+        "title": "Homeless women sought shelter in NYC. They found chronic violence and dysfunction.",
+        "url": "https://gothamist.com/news/homeless-women-sought-shelter-in-nyc-they-found-chronic-violence-and-dysfunction",
+        "source": "newsapi",
+        "score": 0.281,
+        "snippet": "The Tillary Street Women's Shelter sits in the shadows of new development in Downtown Brooklyn on April 27, 2025.\n \n\nFights, assaults and deaths have long plagued the Tillary Street Women’s Shelter in Downtown Brooklyn. Emergencies have onl..."
+      },
+      {
+        "doc_id": "https://newrepublic.com/article/209860/millions-risk-losing-rental-assistance-new-trump-rule",
+        "title": "New Trump Rule Puts Millions at Risk of Losing Rental Assistance",
+        "url": "https://newrepublic.com/article/209860/millions-risk-losing-rental-assistance-new-trump-rule",
+        "source": "newsapi",
+        "score": 0.4726,
+        "snippet": "The Trump administration is proposing a rule that would upend the way federal rental assistance is administered. By allowing new work requirements for the low-income Americans who receive aid, and more stringent time limits on beneficiaries..."
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 1.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 1.0
+    },
+    "llm_judge_raw_verdict": "partially_supported",
+    "p_llm": 0.8,
+    "llm_rationale": "The text claims that rental aid or social housing are for cases like this, implying that there is a specific case in mind. However, the evidence does not provide any information about a specific case. The second claim, 'Not a foreigner benefiting from public housing as long as there are Spaniards on the street', is partially supported by the fact that public housing is subsidized or affordable housing provided to those who meet certain criteria (e.g., means-testing or administrative measures of housing needs). However, the evidence does not provide any information about prioritizing Spanish citizens over foreigners in need of public housing.",
+    "alignment": [
+      {
+        "claim": "Rental aid or social housing are for cases like this.",
+        "evidence_title": "Public housing",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=177912",
+        "score": 0.4779
+      },
+      {
+        "claim": "Not a foreigner benefiting from public housing as long as there are Spaniards on the street.",
+        "evidence_title": "Public housing",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=177912",
+        "score": 0.4709
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "Rental aid or social housing are for cases like this.",
+        "evidences": [
+          {
+            "title": "Public housing",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=177912",
+            "score": 0.4779
+          },
+          {
+            "title": "New Trump Rule Puts Millions at Risk of Losing Rental Assistance",
+            "source": "newsapi",
+            "url": "https://newrepublic.com/article/209860/millions-risk-losing-rental-assistance-new-trump-rule",
+            "score": 0.4726
+          }
+        ]
+      },
+      {
+        "claim": "Not a foreigner benefiting from public housing as long as there are Spaniards on the street.",
+        "evidences": [
+          {
+            "title": "Public housing",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=177912",
+            "score": 0.4709
+          },
+          {
+            "title": "Affordable housing",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=3531662",
+            "score": 0.3756
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"Rental aid or social housing are for cases like this.\". Retrieved evidence has high relevance. Sources: wikipedia · Affordable housing; newsapi · New Trump Rule Puts Millions at Risk of Losing Rental Assistance; wikipedia · Public housing. Quotes: \"Demand for affordable housing is generally associated with a decrease in housing affordability, such as rent increases, in addition to increased homelessness\" \"The Trump administration is proposing a rule that would upend the way federal rental assistance is administered\" \"One can regard social housing as a potential remedy for housing inequality\"",
+    "score_verdict": "score_indicates_likely_reliable",
+    "evidence_relevance_label": "strong_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 2 | Evidences: 3 | top_sim=0.476"
+  }
+]

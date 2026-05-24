@@ -1,0 +1,29 @@
+[
+  {
+    "doc_id": "e1",
+    "title": "WHO - Vaccines and misinformation",
+    "url": "https://example.org/who-vaccines",
+    "source": "WHO",
+    "text": "Vaccines are rigorously tested for safety and efficacy. Misinformation can reduce uptake and increase preventable disease.",
+    "created_at": "2024-01-10",
+    "lang": "en"
+  },
+  {
+    "doc_id": "e2",
+    "title": "EU vs Disinfo - Overview",
+    "url": "https://example.org/euvsdisinfo",
+    "source": "EUvsDisinfo",
+    "text": "Disinformation campaigns often use emotional language, false dilemmas, and selective framing to influence audiences.",
+    "created_at": "2024-02-05",
+    "lang": "en"
+  },
+  {
+    "doc_id": "e3",
+    "title": "Reuters - Fact check example",
+    "url": "https://example.org/reuters-factcheck",
+    "source": "Reuters",
+    "text": "A fact-check typically compares the claim with official records, credible reports, and primary sources, clarifying what is supported.",
+    "created_at": "2024-03-12",
+    "lang": "en"
+  }
+]

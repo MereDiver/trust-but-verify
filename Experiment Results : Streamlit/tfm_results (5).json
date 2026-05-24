@@ -1,0 +1,194 @@
+[
+  {
+    "original_text": "Fidèle à son engagement historique pour une paix juste et durable au Proche-Orient, j’ai décidé que la France reconnaîtra l’État de Palestine.\n                              \nJ’en ferai l’annonce solennelle à l’Assemblée générale des Nations unies, au mois de septembre prochain. https://t.co/7yQLkqoFWC",
+    "cleaned_text": "Fidèle à son engagement historique pour une paix juste et durable au Proche-Orient, j’ai décidé que la France reconnaîtra l’État de Palestine. J’en ferai l’annonce solennelle à l’Assemblée générale des Nations unies, au mois de septembre prochain.",
+    "detected_language": "fr",
+    "pivot_text": "Faithful to its historic commitment to a just and lasting peace in the Middle East, I have decided that France will recognize the State of Palestine. I will make the solemn announcement at the United Nations General Assembly next September.",
+    "extracted_claims": [
+      "Faithful to its historic commitment to a just and lasting peace in the Middle East, I have decided that France will recognize the State of Palestine.",
+      "I will make the solemn announcement at the United Nations General Assembly next September."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "562592",
+        "title": "History of the Israeli–Palestinian conflict",
+        "url": "https://en.wikipedia.org/?curid=562592",
+        "source": "wikipedia",
+        "score": 0.4803,
+        "snippet": "The Palestinians seek to establish their own independent state in at least one part of historic Palestine"
+      },
+      {
+        "doc_id": "75001640",
+        "title": "International reactions to the Gaza war",
+        "url": "https://en.wikipedia.org/?curid=75001640",
+        "source": "wikipedia",
+        "score": 0.3686,
+        "snippet": "A number of countries, including many of Israel's Western allies, such as the United States and a number of European countries, condemned the attacks led by Hamas, expressed solidarity for Israel and stated that Israel has a right to defend..."
+      }
+    ],
+    "baseline_score": 0.7685247834990178,
+    "context_score": 0.35,
+    "llm_judge_score": 50.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_partially_supports_claim",
+    "final_score": 0.6868,
+    "primary_verdict": "retrieved_evidence_partially_supports_claim",
+    "verdict": "retrieved_evidence_partially_supports_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.7685, context_score=0.35, supervised_score=None, llm_support_score=50.0. Final score=0.6868. Baseline: Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: semantic support found (sim≈0.48). Evidence relevance: Bonus: highly relevant evidence was retrieved (baseline). Claims: 2 | Evidences: 2 | top_sim=0.480 LLM-as-judge: The text claims that France has always been committed to a just and lasting peace in the Middle East, but the provided evidence only mentions the history of the Israeli-Palestinian conflict and international reactions to the Gaza war. It does not provide any information about France's commitment or actions regarding this issue.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "1948462359468802252",
+      "created_at": "2025-07-24T19:16:41.000Z",
+      "like_count": 66089,
+      "retweet_count": 12299,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "pos",
+      "sentiment_score": 0.8885,
+      "entities": [
+        {
+          "text": "the Middle East",
+          "label": "LOC"
+        },
+        {
+          "text": "France",
+          "label": "GPE"
+        },
+        {
+          "text": "the State of Palestine",
+          "label": "ORG"
+        },
+        {
+          "text": "the United Nations General Assembly",
+          "label": "ORG"
+        },
+        {
+          "text": "next September",
+          "label": "DATE"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "562592",
+        "title": "History of the Israeli–Palestinian conflict",
+        "url": "https://en.wikipedia.org/?curid=562592",
+        "source": "wikipedia",
+        "score": 0.4803,
+        "snippet": "The history of the Israeli–Palestinian conflict traces back to the late 19th century when Zionists sought to establish a homeland for the Jewish people in Ottoman-controlled Palestine, a region roughly corresponding to the Land of Israel in..."
+      },
+      {
+        "doc_id": "75001640",
+        "title": "International reactions to the Gaza war",
+        "url": "https://en.wikipedia.org/?curid=75001640",
+        "source": "wikipedia",
+        "score": 0.3686,
+        "snippet": "On 7 October 2023, a large escalation of the Gaza–Israel conflict began with a coordinated offensive by multiple Palestinian militant groups, led by Hamas, against Israel. A number of countries, including many of Israel's Western allies, su..."
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 1.0
+    },
+    "llm_judge_raw_verdict": "partially_supported",
+    "p_llm": 0.5,
+    "llm_rationale": "The text claims that France has always been committed to a just and lasting peace in the Middle East, but the provided evidence only mentions the history of the Israeli-Palestinian conflict and international reactions to the Gaza war. It does not provide any information about France's commitment or actions regarding this issue.",
+    "alignment": [
+      {
+        "claim": "Faithful to its historic commitment to a just and lasting peace in the Middle East, I have decided that France will recognize the State of Palestine.",
+        "evidence_title": "History of the Israeli–Palestinian conflict",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=562592",
+        "score": 0.4271
+      },
+      {
+        "claim": "I will make the solemn announcement at the United Nations General Assembly next September.",
+        "evidence_title": "International reactions to the Gaza war",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=75001640",
+        "score": 0.2278
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "Faithful to its historic commitment to a just and lasting peace in the Middle East, I have decided that France will recognize the State of Palestine.",
+        "evidences": [
+          {
+            "title": "History of the Israeli–Palestinian conflict",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=562592",
+            "score": 0.4271
+          },
+          {
+            "title": "International reactions to the Gaza war",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=75001640",
+            "score": 0.3565
+          }
+        ]
+      },
+      {
+        "claim": "I will make the solemn announcement at the United Nations General Assembly next September.",
+        "evidences": [
+          {
+            "title": "International reactions to the Gaza war",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=75001640",
+            "score": 0.2278
+          },
+          {
+            "title": "History of the Israeli–Palestinian conflict",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=562592",
+            "score": 0.0911
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"Faithful to its historic commitment to a just and lasting peace in the Middle East, I have decided that France will recognize the State of Palestine.\". Retrieved evidence has high relevance. Sources: wikipedia · History of the Israeli–Palestinian conflict; wikipedia · International reactions to the Gaza war. Quotes: \"The Palestinians seek to establish their own independent state in at least one part of historic Palestine\" \"A number of countries, including many of Israel's Western allies, such as the United States and a number of European countries, condemned the attacks led by Hamas, expressed solidarity for Israel and stated that Israel has a right to defend...\"",
+    "score_verdict": "score_indicates_likely_reliable",
+    "evidence_relevance_label": "strong_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Bonus: highly relevant evidence was retrieved (baseline). | Claims: 2 | Evidences: 2 | top_sim=0.480"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "original_text": "Es wird mit uns keine Kürzungen der gesetzlichen Renten geben. Unser Ziel ist und bleibt ein starkes und solidarisches Deutschland – auch in der Altersversorgung. https://t.co/uFDtvvYDrW",
+    "cleaned_text": "Es wird mit uns keine Kürzungen der gesetzlichen Renten geben. Unser Ziel ist und bleibt ein starkes und solidarisches Deutschland – auch in der Altersversorgung.",
+    "detected_language": "de",
+    "pivot_text": "With us there will be no cuts in statutory pensions. Our goal is and remains a strong and solidarity-based Germany – also in pension provision.",
+    "extracted_claims": [
+      "Our goal is and remains a strong and solidarity-based Germany – also in pension provision.",
+      "With us there will be no cuts in statutory pensions."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "61103",
+        "title": "German reunification",
+        "url": "https://en.wikipedia.org/?curid=61103",
+        "source": "wikipedia",
+        "score": 0.3909,
+        "snippet": "In 1990, a range of opinions continued to be maintained over whether a reunited Germany could be said to represent \"Germany as a whole\" for this purpose"
+      },
+      {
+        "doc_id": "19860926",
+        "title": "History of the Social Democratic Party of Germany",
+        "url": "https://en.wikipedia.org/?curid=19860926",
+        "source": "wikipedia",
+        "score": 0.3861,
+        "snippet": "The foundation of the Social Democratic Party of Germany (German: Sozialdemokratische Partei Deutschlands, SPD) can be traced back to the 1860s, and it has represented the centre-left in German politics for much of the 20th and 21st centuri..."
+      },
+      {
+        "doc_id": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+        "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+        "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+        "source": "newsapi",
+        "score": 0.1326,
+        "snippet": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN"
+      }
+    ],
+    "baseline_score": 0.6456563062257954,
+    "context_score": 0.1,
+    "llm_judge_score": 0.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+    "final_score": 0.4878,
+    "primary_verdict": "retrieved_evidence_does_not_support_claim",
+    "verdict": "retrieved_evidence_does_not_support_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.6457, context_score=0.1, supervised_score=None, llm_support_score=0.0. Final score=0.4878. Baseline: Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: weak semantic support (sim≈0.39). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 2 | Evidences: 3 | top_sim=0.391 LLM-as-judge: The provided evidence does not mention anything about pension cuts or the goal of a strong and solidarity-based Germany in pension provision, making it impossible to support or contradict the claims.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2048096924830450158",
+      "created_at": "2026-04-25T17:48:53.000Z",
+      "like_count": 709,
+      "retweet_count": 140,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": true,
+      "translation_mode": "google",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "pos",
+      "sentiment_score": 0.6355,
+      "entities": [
+        {
+          "text": "Germany",
+          "label": "GPE"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "19860926",
+        "title": "History of the Social Democratic Party of Germany",
+        "url": "https://en.wikipedia.org/?curid=19860926",
+        "source": "wikipedia",
+        "score": 0.3861,
+        "snippet": "The foundation of the Social Democratic Party of Germany (German: Sozialdemokratische Partei Deutschlands, SPD) can be traced back to the 1860s, and it has represented the centre-left in German politics for much of the 20th and 21st centuri..."
+      },
+      {
+        "doc_id": "61103",
+        "title": "German reunification",
+        "url": "https://en.wikipedia.org/?curid=61103",
+        "source": "wikipedia",
+        "score": 0.3909,
+        "snippet": "German reunification (German: Deutsche Wiedervereinigung), also known as the expansion of the Federal Republic of Germany (BRD), was the process of re-establishing Germany as a single sovereign state, which began on 9 November 1989 and culm..."
+      },
+      {
+        "doc_id": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+        "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+        "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+        "source": "newsapi",
+        "score": 0.1326,
+        "snippet": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUBdokumen.pub"
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 0.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 0.0
+    },
+    "llm_judge_raw_verdict": "not_supported",
+    "p_llm": 0.0,
+    "llm_rationale": "The provided evidence does not mention anything about pension cuts or the goal of a strong and solidarity-based Germany in pension provision, making it impossible to support or contradict the claims.",
+    "alignment": [
+      {
+        "claim": "Our goal is and remains a strong and solidarity-based Germany – also in pension provision.",
+        "evidence_title": "German reunification",
+        "evidence_source": "wikipedia",
+        "evidence_url": "https://en.wikipedia.org/?curid=61103",
+        "score": 0.4455
+      },
+      {
+        "claim": "With us there will be no cuts in statutory pensions.",
+        "evidence_title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+        "evidence_source": "newsapi",
+        "evidence_url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+        "score": 0.1475
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "Our goal is and remains a strong and solidarity-based Germany – also in pension provision.",
+        "evidences": [
+          {
+            "title": "German reunification",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=61103",
+            "score": 0.4455
+          },
+          {
+            "title": "History of the Social Democratic Party of Germany",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=19860926",
+            "score": 0.3878
+          }
+        ]
+      },
+      {
+        "claim": "With us there will be no cuts in statutory pensions.",
+        "evidences": [
+          {
+            "title": "The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB",
+            "source": "newsapi",
+            "url": "https://dokumen.pub/the-next-shift-the-fall-of-industry-and-the-rise-of-health-care-in-rust-belt-america-9780674259836.html",
+            "score": 0.1475
+          },
+          {
+            "title": "History of the Social Democratic Party of Germany",
+            "source": "wikipedia",
+            "url": "https://en.wikipedia.org/?curid=19860926",
+            "score": 0.083
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"Our goal is and remains a strong and solidarity-based Germany – also in pension provision.\". Retrieved evidence has moderate relevance. Sources: wikipedia · German reunification; wikipedia · History of the Social Democratic Party of Germany; newsapi · The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN.PUB. Quotes: \"In 1990, a range of opinions continued to be maintained over whether a reunited Germany could be said to represent \"Germany as a whole\" for this purpose\" \"The foundation of the Social Democratic Party of Germany (German: Sozialdemokratische Partei Deutschlands, SPD) can be traced back to the 1860s, and it has represented the centre-left in German politics for much of the 20th and 21st centuri...\" \"The Next Shift: The Fall of Industry and the Rise of Health Care in Rust Belt America\r 9780674259836 - DOKUMEN\"",
+    "score_verdict": "score_indicates_uncertain",
+    "evidence_relevance_label": "moderate_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 2 | Evidences: 3 | top_sim=0.391"
+  }
+]

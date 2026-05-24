@@ -1,0 +1,158 @@
+[
+  {
+    "original_text": "South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black!\n\nWe were offered many times the opportunity to bribe our way to a license by pretending that a Black guy runs Starlink SA, but I have refused to do so on principle. https://t.co/m6G1ZQcC1C",
+    "cleaned_text": "South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black! We were offered many times the opportunity to bribe our way to a license by pretending that a Black guy runs Starlink SA, but I have refused to do so on principle.",
+    "detected_language": "en",
+    "pivot_text": "South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black! We were offered many times the opportunity to bribe our way to a license by pretending that a Black guy runs Starlink SA, but I have refused to do so on principle.",
+    "extracted_claims": [
+      "South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black!",
+      "We were offered many times the opportunity to bribe our way to a license by pretending that a Black guy runs Starlink SA, but I have refused to do so on principle."
+    ],
+    "retrieved_evidences": [
+      {
+        "doc_id": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+        "title": "Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid ...",
+        "url": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+        "source": "factcheck:AFP Fact Check",
+        "score": 0.2728,
+        "snippet": "Elon Musk snubs South African President Cyril Ramaphosa"
+      }
+    ],
+    "baseline_score": 0.52497918747894,
+    "context_score": 0.1,
+    "llm_judge_score": 0.0,
+    "llm_judge_status": "llm_judge_completed",
+    "evidence_judge_verdict": "retrieved_evidence_does_not_support_claim",
+    "final_score": 0.4275,
+    "primary_verdict": "retrieved_evidence_does_not_support_claim",
+    "verdict": "retrieved_evidence_does_not_support_claim",
+    "rationale": "The score is an explainable estimate, not a definitive fact-check. Available components were combined only when enabled and successfully computed. Scores: baseline_score=0.525, context_score=0.1, supervised_score=None, llm_support_score=0.0. Final score=0.4275. Baseline: Penalty: all-caps words detected (baseline). Bonus: contains a URL, which may support verification (baseline). Small bonus: moderate engagement, which is not evidence of truth (baseline). Evidence: weak semantic support (sim≈0.27). Evidence relevance: Small bonus: moderately relevant evidence was retrieved. Claims: 2 | Evidences: 1 | top_sim=0.273 LLM-as-judge: The evidence provided does not mention anything about Starlink being denied a license in South Africa or any attempts to bribe officials by pretending a Black person runs the company.",
+    "limitations": [
+      "Local evidence retrieval disabled."
+    ],
+    "metadata": {
+      "source": "x",
+      "id": "2043280270238101890",
+      "created_at": "2026-04-12T10:49:13.000Z",
+      "like_count": 372550,
+      "retweet_count": 63894,
+      "url": null,
+      "label": null,
+      "gold_label": null,
+      "translation_used": false,
+      "translation_mode": "off",
+      "hashtags": [],
+      "mentions": [],
+      "url_domains": [
+        "t.co"
+      ],
+      "url_categories": [
+        "other"
+      ],
+      "url_count": 1,
+      "emoji_count": 0,
+      "sentiment_label": "neg",
+      "sentiment_score": -0.2363,
+      "entities": [
+        {
+          "text": "South Africa",
+          "label": "GPE"
+        },
+        {
+          "text": "Starlink",
+          "label": "ORG"
+        },
+        {
+          "text": "Starlink SA",
+          "label": "ORG"
+        }
+      ],
+      "topic_label": null,
+      "emotion_top": null,
+      "emotion_counts": {
+        "anger": 0,
+        "fear": 0,
+        "sadness": 0,
+        "joy": 0,
+        "surprise": 0,
+        "disgust": 0,
+        "trust": 0,
+        "anticipation": 0
+      }
+    },
+    "local_evidence": [],
+    "external_evidence": [
+      {
+        "doc_id": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+        "title": "Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid ...",
+        "url": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+        "source": "factcheck:AFP Fact Check",
+        "score": 0.2728,
+        "snippet": "Elon Musk snubs South African President Cyril Ramaphosa"
+      }
+    ],
+    "evidence_source_type": "external",
+    "baseline_features": {
+      "emotive_terms": 0.0,
+      "absolutes": 0.0,
+      "many_exclamations": 0.0,
+      "allcaps": 1.0,
+      "has_url": 1.0,
+      "hashtag_norm": 0.0,
+      "mention_norm": 0.0,
+      "emoji_norm": 0.0,
+      "url_news": 0.0,
+      "url_social": 0.0,
+      "engagement_log": 1.0,
+      "evidence_support": 0.0
+    },
+    "llm_judge_raw_verdict": "not_supported",
+    "p_llm": 0.0,
+    "llm_rationale": "The evidence provided does not mention anything about Starlink being denied a license in South Africa or any attempts to bribe officials by pretending a Black person runs the company.",
+    "alignment": [
+      {
+        "claim": "South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black!",
+        "evidence_title": "Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid ...",
+        "evidence_source": "factcheck:AFP Fact Check",
+        "evidence_url": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+        "score": 0.2728
+      },
+      {
+        "claim": "We were offered many times the opportunity to bribe our way to a license by pretending that a Black guy runs Starlink SA, but I have refused to do so on principle.",
+        "evidence_title": "Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid ...",
+        "evidence_source": "factcheck:AFP Fact Check",
+        "evidence_url": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+        "score": 0.266
+      }
+    ],
+    "alignment_topk": [
+      {
+        "claim": "South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black!",
+        "evidences": [
+          {
+            "title": "Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid ...",
+            "source": "factcheck:AFP Fact Check",
+            "url": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+            "score": 0.2728
+          }
+        ]
+      },
+      {
+        "claim": "We were offered many times the opportunity to bribe our way to a license by pretending that a Black guy runs Starlink SA, but I have refused to do so on principle.",
+        "evidences": [
+          {
+            "title": "Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid ...",
+            "source": "factcheck:AFP Fact Check",
+            "url": "https://factcheck.afp.com/doc.afp.com.A9WB89E",
+            "score": 0.266
+          }
+        ]
+      }
+    ],
+    "grounded_response": "Main claim: \"South Africa won’t allow Starlink to be licensed, even though I was BORN THERE, simply because I am not Black!\". Retrieved evidence has moderate relevance. Sources: factcheck:AFP Fact Check · Resurfaced 2025 clip fuels false Musk-Ramaphosa snub claim amid .... Quotes: \"Elon Musk snubs South African President Cyril Ramaphosa\"",
+    "score_verdict": "score_indicates_likely_unreliable",
+    "evidence_relevance_label": "moderate_retrieved_context",
+    "label_bin": null,
+    "context_rationale": "Small bonus: moderately relevant evidence was retrieved. | Claims: 2 | Evidences: 1 | top_sim=0.273"
+  }
+]
